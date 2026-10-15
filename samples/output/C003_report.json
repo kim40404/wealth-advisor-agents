@@ -1,0 +1,403 @@
+{
+  "run_id": "20261015T213016-3c1e77",
+  "generated_at": "2026-10-15T14:30:16.281623Z",
+  "client_id": "C003",
+  "client": {
+    "client_id": "C003",
+    "name": "Daniel Okafor",
+    "currency": "USD",
+    "declared_monthly_income": null,
+    "risk_tolerance": "unknown",
+    "risk_tolerance_source": "default",
+    "kyc_status": "unknown",
+    "goals": [],
+    "investment_horizon_years": null,
+    "relationship_manager": null,
+    "last_contact_date": null
+  },
+  "status": "partial",
+  "confidence": 0.56,
+  "confidence_notes": [
+    "-0.05: monthly income not declared; inferred from credit transactions",
+    "-0.07: 9 of 63 transactions dropped as invalid",
+    "-0.12: 2 of 5 holdings dropped as invalid",
+    "-0.20: no CRM record for this client"
+  ],
+  "summary": "Daniel Okafor (unknown risk profile) has a risk score of 34/100 with 2 active anomalies, 2 of them high or critical. Most significant: ETH is down 47.1% from its peak (USD 7,900.00 to USD 4,180.00). First review on record for this client, so there is no earlier run to compare against. First priority: Review the investment case for ETH (down 47.1%) and decide whether to hold, trim or harvest the tax loss.",
+  "data_quality": {
+    "transactions_received": 63,
+    "transactions_valid": 54,
+    "holdings_received": 5,
+    "holdings_valid": 3,
+    "crm_status": "missing",
+    "market_status": "ok",
+    "issues": [
+      {
+        "section": "transactions",
+        "index": 1,
+        "record_id": "C003-T9001",
+        "reason": "amount: Field required"
+      },
+      {
+        "section": "transactions",
+        "index": 2,
+        "record_id": null,
+        "reason": "id: Field required"
+      },
+      {
+        "section": "transactions",
+        "index": 13,
+        "record_id": "C003-T9005",
+        "reason": "timestamp: Field required"
+      },
+      {
+        "section": "transactions",
+        "index": 19,
+        "record_id": "C003-T9008",
+        "reason": "type: Input should be 'card', 'direct_debit', 'transfer', 'deposit', 'atm' or 'fee'"
+      },
+      {
+        "section": "transactions",
+        "index": 27,
+        "record_id": "C003-T9003",
+        "reason": "currency: Value error, unknown currency 'XYZ'"
+      },
+      {
+        "section": "transactions",
+        "index": 30,
+        "record_id": "C003-T9002",
+        "reason": "timestamp: Input should be a valid datetime or date, month value is outside expected range of 1-12"
+      },
+      {
+        "section": "transactions",
+        "index": 53,
+        "record_id": "C003-T9004",
+        "reason": "amount: Input should be a valid number, unable to parse string as a number"
+      },
+      {
+        "section": "transactions",
+        "index": 56,
+        "record_id": "C003-T0005",
+        "reason": "duplicate transaction id; keeping the first occurrence"
+      },
+      {
+        "section": "transactions",
+        "index": 58,
+        "record_id": "C003-T9006",
+        "reason": "amount: Input should be greater than 0"
+      },
+      {
+        "section": "holdings",
+        "index": 3,
+        "record_id": "MARGIN",
+        "reason": "market_value: Input should be greater than or equal to 0"
+      },
+      {
+        "section": "holdings",
+        "index": 4,
+        "record_id": "XYZ123",
+        "reason": "asset_class: Field required"
+      },
+      {
+        "section": "crm",
+        "index": null,
+        "record_id": null,
+        "reason": "no CRM record for this client; using a default profile (risk_tolerance=unknown)"
+      }
+    ]
+  },
+  "metrics": {
+    "currency": "USD",
+    "total_portfolio_value": 18430.0,
+    "allocation_pct": {
+      "equity": 65.7,
+      "crypto": 22.7,
+      "cash": 11.7
+    },
+    "top_holding": {
+      "symbol": "VOO",
+      "name": "Vanguard S&P 500 ETF",
+      "pct": 65.7,
+      "diversified": true
+    },
+    "hhi": 4961,
+    "risky_asset_pct": 88.3,
+    "cash_holdings": 2150.0,
+    "portfolio_return_pct": -4.3,
+    "benchmark": {
+      "name": "Moderate model (60/35/5)",
+      "return_1y_pct": 8.4,
+      "excess_return_pct": -12.7,
+      "risk_free_rate_pct": 4.25,
+      "as_of": "2026-09-30"
+    },
+    "monthly_cash_flow": [
+      {
+        "month": "2026-07",
+        "income": 6200.0,
+        "spending": 2293.01,
+        "invested": 0.0,
+        "other_outflows": 600.0,
+        "net": 3306.99,
+        "spending_by_category": {
+          "uncategorized": 1805.34,
+          "groceries": 158.41,
+          "utilities": 151.27,
+          "transport": 105.88,
+          "dining": 72.11
+        }
+      },
+      {
+        "month": "2026-08",
+        "income": 6200.0,
+        "spending": 2298.03,
+        "invested": 0.0,
+        "other_outflows": 600.0,
+        "net": 3301.97,
+        "spending_by_category": {
+          "housing": 1650.0,
+          "uncategorized": 220.56,
+          "groceries": 165.93,
+          "utilities": 115.75,
+          "transport": 81.36,
+          "dining": 64.43
+        }
+      },
+      {
+        "month": "2026-09",
+        "income": 6200.0,
+        "spending": 2273.04,
+        "invested": 0.0,
+        "other_outflows": 600.0,
+        "net": 3326.96,
+        "spending_by_category": {
+          "housing": 1650.0,
+          "groceries": 253.41,
+          "utilities": 168.02,
+          "transport": 103.4,
+          "dining": 68.65,
+          "uncategorized": 29.56
+        }
+      }
+    ],
+    "avg_monthly_income": 6200.0,
+    "income_source": "observed",
+    "avg_monthly_spending": 2288.03,
+    "savings_rate_pct": 53.4,
+    "spending_by_category": {
+      "housing": 3300.0,
+      "uncategorized": 2055.46,
+      "groceries": 577.75,
+      "utilities": 435.04,
+      "transport": 290.64,
+      "dining": 205.19
+    },
+    "cash_buffer_months": 0.9
+  },
+  "risk_score": 34,
+  "risk_breakdown": [
+    {
+      "component": "transaction_behaviour",
+      "points": 0,
+      "max_points": 35,
+      "reason": "no active anomalies"
+    },
+    {
+      "component": "portfolio_risk",
+      "points": 12,
+      "max_points": 30,
+      "reason": "1 active anomaly (1 high) = 12 points"
+    },
+    {
+      "component": "liquidity_and_cashflow",
+      "points": 12,
+      "max_points": 25,
+      "reason": "1 active anomaly (1 high) = 12 points"
+    },
+    {
+      "component": "data_and_compliance_gaps",
+      "points": 10,
+      "max_points": 10,
+      "reason": "risk tolerance unknown, KYC status 'unknown'"
+    }
+  ],
+  "anomalies": [
+    {
+      "id": "holding_drawdown:ETH",
+      "type": "holding_drawdown",
+      "category": "portfolio",
+      "severity": "high",
+      "evidence": {
+        "symbol": "ETH",
+        "market_value": 4180.0,
+        "reference_value": 7900.0,
+        "reference": "peak",
+        "drawdown_pct": 47.1,
+        "threshold_pct": 20.0
+      },
+      "explanation": "ETH is down 47.1% from its peak (USD 7,900.00 to USD 4,180.00).",
+      "rule_or_method": "holding drawdown from peak (or cost) > 20%",
+      "status": "new",
+      "times_seen_before": 0,
+      "previously_dismissed": false,
+      "dismissed": false,
+      "original_severity": null,
+      "human_note": null
+    },
+    {
+      "id": "low_cash_buffer:portfolio",
+      "type": "low_cash_buffer",
+      "category": "cashflow",
+      "severity": "high",
+      "evidence": {
+        "cash_holdings": 2150.0,
+        "avg_monthly_spending": 2288.03,
+        "months": 0.9,
+        "threshold_months": 3.0
+      },
+      "explanation": "Cash holdings of USD 2,150.00 cover only 0.9 months of average spending (USD 2,288.03/month); the guideline is at least 3 months.",
+      "rule_or_method": "cash / average monthly spending < 3 months",
+      "status": "new",
+      "times_seen_before": 0,
+      "previously_dismissed": false,
+      "dismissed": false,
+      "original_severity": null,
+      "human_note": null
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "R1",
+      "action": "Review the investment case for ETH (down 47.1%) and decide whether to hold, trim or harvest the tax loss.",
+      "rationale": "ETH is down 47.1% from its peak (USD 7,900.00 to USD 4,180.00).",
+      "priority": "high",
+      "linked_anomalies": [
+        "holding_drawdown:ETH"
+      ],
+      "confidence": 0.45
+    },
+    {
+      "id": "R2",
+      "action": "Build the emergency fund to at least 3 months of spending (about USD 6,864.09); it currently covers 0.9 months.",
+      "rationale": "Cash holdings of USD 2,150.00 cover only 0.9 months of average spending (USD 2,288.03/month); the guideline is at least 3 months.",
+      "priority": "high",
+      "linked_anomalies": [
+        "low_cash_buffer:portfolio"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "id": "R3",
+      "action": "Complete the client's CRM profile (risk tolerance, goals, KYC) before acting on suitability-sensitive advice.",
+      "rationale": "No CRM profile was available, so the portfolio could not be checked against a confirmed risk tolerance.",
+      "priority": "high",
+      "linked_anomalies": [],
+      "confidence": 0.53
+    }
+  ],
+  "human_review": {
+    "required": true,
+    "outcome": "approved",
+    "trigger_reasons": [
+      "2 high/critical anomalies"
+    ],
+    "mode": "auto",
+    "reviewer": "auto-approve",
+    "decided_at": "2026-10-15T14:30:16.277961Z",
+    "decisions": [
+      {
+        "action": "approve",
+        "anomaly_id": null,
+        "value": null,
+        "note": "auto-approved (non-interactive run)"
+      }
+    ],
+    "changes": [
+      "Approved without changes (auto-approved (non-interactive run))"
+    ]
+  },
+  "memory_context": {
+    "previous_runs": 0,
+    "last_run_at": null,
+    "last_risk_score": null,
+    "risk_score_change": null,
+    "new_anomalies": [
+      "holding_drawdown:ETH",
+      "low_cash_buffer:portfolio"
+    ],
+    "recurring_anomalies": [],
+    "resolved_since_last_run": [],
+    "previously_dismissed": [],
+    "changes_summary": [
+      "First review on record for this client, so there is no earlier run to compare against."
+    ]
+  },
+  "execution_trace": [
+    {
+      "step": "fetch_data",
+      "agent": "data_fetcher",
+      "status": "partial",
+      "duration_ms": 3.3,
+      "attempts": 1,
+      "note": null
+    },
+    {
+      "step": "analyze",
+      "agent": "analyzer",
+      "status": "success",
+      "duration_ms": 3.2,
+      "attempts": 1,
+      "note": null
+    },
+    {
+      "step": "human_checkpoint",
+      "agent": "hitl",
+      "status": "success",
+      "duration_ms": 0.2,
+      "attempts": 1,
+      "note": null
+    },
+    {
+      "step": "advise",
+      "agent": "advisor",
+      "status": "success",
+      "duration_ms": 1.1,
+      "attempts": 1,
+      "note": null
+    },
+    {
+      "step": "persist_memory",
+      "agent": "long_term_memory",
+      "status": "success",
+      "duration_ms": 1.8,
+      "attempts": 1,
+      "note": null
+    }
+  ],
+  "routing_decisions": [
+    "plan: execution plan: fetch_data -> analyze -> human_checkpoint -> advise -> persist_memory",
+    "continue_partial: fetch_data returned partial results (transactions: amount: Field required (record C003-T9001); transactions: id: Field required; +10 more) -> continuing with partial data, confidence lowered to 0.56",
+    "proceed: analyze succeeded -> routing to human_checkpoint",
+    "pause_for_review: 2 high/critical anomalies -> pausing for human review (auto mode)",
+    "proceed: human_checkpoint succeeded -> routing to advise",
+    "proceed: advise succeeded -> routing to persist_memory",
+    "proceed: persist_memory succeeded -> finalizing the report"
+  ],
+  "llm_used": "rule_based",
+  "errors": [],
+  "warnings": [
+    "transactions: amount: Field required (record C003-T9001)",
+    "transactions: id: Field required",
+    "transactions: timestamp: Field required (record C003-T9005)",
+    "transactions: type: Input should be 'card', 'direct_debit', 'transfer', 'deposit', 'atm' or 'fee' (record C003-T9008)",
+    "transactions: currency: Value error, unknown currency 'XYZ' (record C003-T9003)",
+    "transactions: timestamp: Input should be a valid datetime or date, month value is outside expected range of 1-12 (record C003-T9002)",
+    "transactions: amount: Input should be a valid number, unable to parse string as a number (record C003-T9004)",
+    "transactions: duplicate transaction id; keeping the first occurrence (record C003-T0005)",
+    "transactions: amount: Input should be greater than 0 (record C003-T9006)",
+    "holdings: market_value: Input should be greater than or equal to 0 (record MARGIN)",
+    "holdings: asset_class: Field required (record XYZ123)",
+    "crm: no CRM record for this client; using a default profile (risk_tolerance=unknown)"
+  ],
+  "log_file": "logs/run_20261015T213016-3c1e77.jsonl"
+}

@@ -1,0 +1,271 @@
+{
+  "client_id": "C002",
+  "runs": [
+    {
+      "run_id": "20261015T213016-b2b990",
+      "run_at": "2026-10-15T14:30:16.262276Z",
+      "status": "success",
+      "risk_score": 71,
+      "confidence": 1.0,
+      "top_anomalies": [
+        "critical: large_transaction",
+        "high: allocation_mismatch",
+        "high: concentration",
+        "high: new_counterparty_transfer",
+        "high: new_counterparty_transfer"
+      ],
+      "anomaly_ids": [
+        "large_transaction:C002-T0108",
+        "allocation_mismatch:conservative",
+        "concentration:NVDA",
+        "new_counterparty_transfer:C002-T0067",
+        "new_counterparty_transfer:C002-T0108",
+        "zscore_outlier:C002-T0079",
+        "cross_border_transfer:C002-T0067",
+        "duplicate_transaction:C002-T0057",
+        "holding_drawdown:TSLA",
+        "iqr_outlier:C002-T0079",
+        "spending_trend:2026-09",
+        "unusual_hour:C002-T0108",
+        "velocity_burst:C002-T0088"
+      ],
+      "recommendations": [
+        "Contact the client to verify 2 unusual outgoing payment(s), starting with USD 18,500.00 to Apex Global Holdings Ltd on 2026-09-21; escalate to compliance if the client does not recognise them.",
+        "Review flagged card activity with the client: dispute the duplicate USD 64.20 charge at Shell; check the 6 rapid card payments on 2026-09-12 for card compromise and consider reissuing the card; confirm the USD 780.00 dining payment at Le Bernardin.",
+        "Reduce the NVDA position from 45.0% to below 40% of the portfolio, phasing sales over 3-6 months to manage tax impact.",
+        "Rebalance toward a conservative allocation (equities and crypto now 76.1% vs a 60% ceiling), or re-confirm the client's risk tolerance and record it in the CRM.",
+        "Review the investment case for TSLA (down 28.0%) and decide whether to hold, trim or harvest the tax loss.",
+        "Review the monthly budget with the client: spending rose 39.8% in 2026-09, led by dining, shopping, health."
+      ]
+    },
+    {
+      "run_id": "20261015T213016-50541c",
+      "run_at": "2026-10-15T14:30:16.915595Z",
+      "status": "success",
+      "risk_score": 71,
+      "confidence": 1.0,
+      "top_anomalies": [
+        "critical: large_transaction",
+        "high: allocation_mismatch",
+        "high: concentration",
+        "high: new_counterparty_transfer",
+        "high: new_counterparty_transfer"
+      ],
+      "anomaly_ids": [
+        "large_transaction:C002-T0108",
+        "allocation_mismatch:conservative",
+        "concentration:NVDA",
+        "new_counterparty_transfer:C002-T0067",
+        "new_counterparty_transfer:C002-T0108",
+        "cross_border_transfer:C002-T0067",
+        "holding_drawdown:TSLA",
+        "spending_trend:2026-09",
+        "unusual_hour:C002-T0108",
+        "velocity_burst:C002-T0088",
+        "zscore_outlier:C002-T0079",
+        "duplicate_transaction:C002-T0057",
+        "iqr_outlier:C002-T0079"
+      ],
+      "recommendations": [
+        "Contact the client to verify 2 unusual outgoing payment(s), starting with USD 18,500.00 to Apex Global Holdings Ltd on 2026-09-21; escalate to compliance if the client does not recognise them.",
+        "Reduce the NVDA position from 45.0% to below 40% of the portfolio, phasing sales over 3-6 months to manage tax impact.",
+        "Rebalance toward a conservative allocation (equities and crypto now 76.1% vs a 60% ceiling), or re-confirm the client's risk tolerance and record it in the CRM.",
+        "Review flagged card activity with the client: check the 6 rapid card payments on 2026-09-12 for card compromise and consider reissuing the card; confirm the USD 780.00 dining payment at Le Bernardin.",
+        "Review the investment case for TSLA (down 28.0%) and decide whether to hold, trim or harvest the tax loss.",
+        "Review the monthly budget with the client: spending rose 39.8% in 2026-09, led by dining, shopping, health."
+      ]
+    },
+    {
+      "run_id": "20261015T213017-219a54",
+      "run_at": "2026-10-15T14:30:17.537177Z",
+      "status": "success",
+      "risk_score": 71,
+      "confidence": 1.0,
+      "top_anomalies": [
+        "critical: large_transaction",
+        "high: allocation_mismatch",
+        "high: concentration",
+        "high: new_counterparty_transfer",
+        "high: new_counterparty_transfer"
+      ],
+      "anomaly_ids": [
+        "large_transaction:C002-T0108",
+        "allocation_mismatch:conservative",
+        "concentration:NVDA",
+        "new_counterparty_transfer:C002-T0067",
+        "new_counterparty_transfer:C002-T0108",
+        "cross_border_transfer:C002-T0067",
+        "holding_drawdown:TSLA",
+        "spending_trend:2026-09",
+        "unusual_hour:C002-T0108",
+        "velocity_burst:C002-T0088",
+        "zscore_outlier:C002-T0079",
+        "duplicate_transaction:C002-T0057",
+        "iqr_outlier:C002-T0079"
+      ],
+      "recommendations": [
+        "Contact the client to verify 2 unusual outgoing payment(s), starting with USD 18,500.00 to Apex Global Holdings Ltd on 2026-09-21; escalate to compliance if the client does not recognise them.",
+        "Reduce the NVDA position from 45.0% to below 40% of the portfolio, phasing sales over 3-6 months to manage tax impact.",
+        "Rebalance toward a conservative allocation (equities and crypto now 76.1% vs a 60% ceiling), or re-confirm the client's risk tolerance and record it in the CRM.",
+        "Review flagged card activity with the client: check the 6 rapid card payments on 2026-09-12 for card compromise and consider reissuing the card; confirm the USD 780.00 dining payment at Le Bernardin.",
+        "Review the investment case for TSLA (down 28.0%) and decide whether to hold, trim or harvest the tax loss.",
+        "Review the monthly budget with the client: spending rose 39.8% in 2026-09, led by dining, shopping, health."
+      ]
+    }
+  ],
+  "anomaly_history": {
+    "large_transaction:C002-T0108": {
+      "type": "large_transaction",
+      "first_seen": "2026-10-15T14:30:16.262276Z",
+      "last_seen": "2026-10-15T14:30:17.537177Z",
+      "times_seen": 3,
+      "last_severity": "critical"
+    },
+    "allocation_mismatch:conservative": {
+      "type": "allocation_mismatch",
+      "first_seen": "2026-10-15T14:30:16.262276Z",
+      "last_seen": "2026-10-15T14:30:17.537177Z",
+      "times_seen": 3,
+      "last_severity": "high"
+    },
+    "concentration:NVDA": {
+      "type": "concentration",
+      "first_seen": "2026-10-15T14:30:16.262276Z",
+      "last_seen": "2026-10-15T14:30:17.537177Z",
+      "times_seen": 3,
+      "last_severity": "high"
+    },
+    "new_counterparty_transfer:C002-T0067": {
+      "type": "new_counterparty_transfer",
+      "first_seen": "2026-10-15T14:30:16.262276Z",
+      "last_seen": "2026-10-15T14:30:17.537177Z",
+      "times_seen": 3,
+      "last_severity": "high"
+    },
+    "new_counterparty_transfer:C002-T0108": {
+      "type": "new_counterparty_transfer",
+      "first_seen": "2026-10-15T14:30:16.262276Z",
+      "last_seen": "2026-10-15T14:30:17.537177Z",
+      "times_seen": 3,
+      "last_severity": "high"
+    },
+    "zscore_outlier:C002-T0079": {
+      "type": "zscore_outlier",
+      "first_seen": "2026-10-15T14:30:16.262276Z",
+      "last_seen": "2026-10-15T14:30:17.537177Z",
+      "times_seen": 3,
+      "last_severity": "low"
+    },
+    "cross_border_transfer:C002-T0067": {
+      "type": "cross_border_transfer",
+      "first_seen": "2026-10-15T14:30:16.262276Z",
+      "last_seen": "2026-10-15T14:30:17.537177Z",
+      "times_seen": 3,
+      "last_severity": "medium"
+    },
+    "duplicate_transaction:C002-T0057": {
+      "type": "duplicate_transaction",
+      "first_seen": "2026-10-15T14:30:16.262276Z",
+      "last_seen": "2026-10-15T14:30:17.537177Z",
+      "times_seen": 3,
+      "last_severity": "medium"
+    },
+    "holding_drawdown:TSLA": {
+      "type": "holding_drawdown",
+      "first_seen": "2026-10-15T14:30:16.262276Z",
+      "last_seen": "2026-10-15T14:30:17.537177Z",
+      "times_seen": 3,
+      "last_severity": "medium"
+    },
+    "iqr_outlier:C002-T0079": {
+      "type": "iqr_outlier",
+      "first_seen": "2026-10-15T14:30:16.262276Z",
+      "last_seen": "2026-10-15T14:30:17.537177Z",
+      "times_seen": 3,
+      "last_severity": "medium"
+    },
+    "spending_trend:2026-09": {
+      "type": "spending_trend",
+      "first_seen": "2026-10-15T14:30:16.262276Z",
+      "last_seen": "2026-10-15T14:30:17.537177Z",
+      "times_seen": 3,
+      "last_severity": "medium"
+    },
+    "unusual_hour:C002-T0108": {
+      "type": "unusual_hour",
+      "first_seen": "2026-10-15T14:30:16.262276Z",
+      "last_seen": "2026-10-15T14:30:17.537177Z",
+      "times_seen": 3,
+      "last_severity": "medium"
+    },
+    "velocity_burst:C002-T0088": {
+      "type": "velocity_burst",
+      "first_seen": "2026-10-15T14:30:16.262276Z",
+      "last_seen": "2026-10-15T14:30:17.537177Z",
+      "times_seen": 3,
+      "last_severity": "medium"
+    }
+  },
+  "overrides": [
+    {
+      "run_id": "20261015T213016-b2b990",
+      "decided_at": "2026-10-15T14:30:16.260475Z",
+      "reviewer": "auto-approve",
+      "mode": "auto",
+      "action": "approve",
+      "anomaly_id": null,
+      "value": null,
+      "note": "auto-approved (non-interactive run)"
+    },
+    {
+      "run_id": "20261015T213016-50541c",
+      "decided_at": "2026-10-15T14:30:16.905890Z",
+      "reviewer": "Jordan Patel (Relationship Manager)",
+      "mode": "file",
+      "action": "dismiss",
+      "anomaly_id": "duplicate_transaction:C002-T0057",
+      "value": null,
+      "note": "Client confirmed two separate fuel purchases (two cars filled up)."
+    },
+    {
+      "run_id": "20261015T213016-50541c",
+      "decided_at": "2026-10-15T14:30:16.905890Z",
+      "reviewer": "Jordan Patel (Relationship Manager)",
+      "mode": "file",
+      "action": "dismiss",
+      "anomaly_id": "iqr_outlier:C002-T0079",
+      "value": null,
+      "note": "Anniversary dinner; the client mentioned it in advance."
+    },
+    {
+      "run_id": "20261015T213016-50541c",
+      "decided_at": "2026-10-15T14:30:16.905890Z",
+      "reviewer": "Jordan Patel (Relationship Manager)",
+      "mode": "file",
+      "action": "override_severity",
+      "anomaly_id": "zscore_outlier:C002-T0079",
+      "value": "low",
+      "note": "Same anniversary dinner; keep on record at low severity."
+    },
+    {
+      "run_id": "20261015T213016-50541c",
+      "decided_at": "2026-10-15T14:30:16.905890Z",
+      "reviewer": "Jordan Patel (Relationship Manager)",
+      "mode": "file",
+      "action": "approve",
+      "anomaly_id": null,
+      "value": null,
+      "note": "Apex transfer escalated to compliance separately."
+    },
+    {
+      "run_id": "20261015T213017-219a54",
+      "decided_at": "2026-10-15T14:30:17.534499Z",
+      "reviewer": "auto-approve",
+      "mode": "auto",
+      "action": "approve",
+      "anomaly_id": null,
+      "value": null,
+      "note": "auto-approved (non-interactive run)"
+    }
+  ]
+}

@@ -1,0 +1,781 @@
+{
+  "run_id": "20261015T213016-50541c",
+  "generated_at": "2026-10-15T14:30:16.917886Z",
+  "client_id": "C002",
+  "client": {
+    "client_id": "C002",
+    "name": "Marcus Webb",
+    "currency": "USD",
+    "declared_monthly_income": 12000.0,
+    "risk_tolerance": "conservative",
+    "risk_tolerance_source": "crm",
+    "kyc_status": "verified",
+    "goals": [
+      "Retirement income from 2030",
+      "Preserve capital"
+    ],
+    "investment_horizon_years": 4,
+    "relationship_manager": "Jordan Patel",
+    "last_contact_date": "2026-03-02"
+  },
+  "status": "success",
+  "confidence": 1.0,
+  "confidence_notes": [],
+  "summary": "Marcus Webb (conservative risk profile) has a risk score of 71/100 with 11 active anomalies, 5 of them high or critical. Most significant: USD 18,500.00 transfer to Apex Global Holdings Ltd on 2026-09-21 02:14 equals 154% of monthly income (USD 12,000.00); threshold is 50%. Risk score unchanged at 71 since the review on 2026-10-15. 0 new and 13 recurring anomalies; 0 resolved since then. First priority: Contact the client to verify 2 unusual outgoing payment(s), starting with USD 18,500.00 to Apex Global Holdings Ltd on 2026-09-21; escalate to compliance if the client does not recognise them.",
+  "data_quality": {
+    "transactions_received": 117,
+    "transactions_valid": 117,
+    "holdings_received": 6,
+    "holdings_valid": 6,
+    "crm_status": "ok",
+    "market_status": "ok",
+    "issues": []
+  },
+  "metrics": {
+    "currency": "USD",
+    "total_portfolio_value": 560000.0,
+    "allocation_pct": {
+      "equity": 69.3,
+      "cash": 14.6,
+      "bond": 9.3,
+      "crypto": 6.8
+    },
+    "top_holding": {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corp.",
+      "pct": 45.0,
+      "diversified": false
+    },
+    "hhi": 2668,
+    "risky_asset_pct": 76.1,
+    "cash_holdings": 82000.0,
+    "portfolio_return_pct": 40.0,
+    "benchmark": {
+      "name": "Conservative model (35/55/10)",
+      "return_1y_pct": 6.2,
+      "excess_return_pct": 33.8,
+      "risk_free_rate_pct": 4.25,
+      "as_of": "2026-09-30"
+    },
+    "monthly_cash_flow": [
+      {
+        "month": "2026-07",
+        "income": 12000.0,
+        "spending": 5315.42,
+        "invested": 1500.0,
+        "other_outflows": 0.0,
+        "net": 5184.58,
+        "spending_by_category": {
+          "housing": 2850.0,
+          "groceries": 738.54,
+          "dining": 453.97,
+          "utilities": 416.11,
+          "insurance": 310.0,
+          "shopping": 265.26,
+          "transport": 231.38,
+          "entertainment": 50.16
+        }
+      },
+      {
+        "month": "2026-08",
+        "income": 12000.0,
+        "spending": 5586.34,
+        "invested": 1500.0,
+        "other_outflows": 3200.0,
+        "net": 1713.66,
+        "spending_by_category": {
+          "housing": 2850.0,
+          "groceries": 747.93,
+          "dining": 570.73,
+          "utilities": 394.99,
+          "shopping": 343.28,
+          "transport": 324.58,
+          "insurance": 310.0,
+          "entertainment": 44.83
+        }
+      },
+      {
+        "month": "2026-09",
+        "income": 12000.0,
+        "spending": 7809.86,
+        "invested": 1500.0,
+        "other_outflows": 18500.0,
+        "net": -15809.86,
+        "spending_by_category": {
+          "housing": 2850.0,
+          "dining": 1437.63,
+          "shopping": 1008.99,
+          "groceries": 781.74,
+          "health": 560.0,
+          "utilities": 380.59,
+          "insurance": 310.0,
+          "transport": 202.0,
+          "travel": 158.96,
+          "digital": 93.94,
+          "entertainment": 26.01
+        }
+      }
+    ],
+    "avg_monthly_income": 12000.0,
+    "income_source": "declared",
+    "avg_monthly_spending": 6237.21,
+    "savings_rate_pct": -12.3,
+    "spending_by_category": {
+      "housing": 8550.0,
+      "dining": 2462.33,
+      "groceries": 2268.21,
+      "shopping": 1617.53,
+      "utilities": 1191.69,
+      "insurance": 930.0,
+      "transport": 757.96,
+      "health": 560.0,
+      "travel": 158.96,
+      "entertainment": 121.0,
+      "digital": 93.94
+    },
+    "cash_buffer_months": 13.1
+  },
+  "risk_score": 71,
+  "risk_breakdown": [
+    {
+      "component": "transaction_behaviour",
+      "points": 35,
+      "max_points": 35,
+      "reason": "7 active anomalies (1 critical, 2 high, 3 medium, 1 low) = 63 points, capped at 35"
+    },
+    {
+      "component": "portfolio_risk",
+      "points": 30,
+      "max_points": 30,
+      "reason": "3 active anomalies (2 high, 1 medium) = 30 points"
+    },
+    {
+      "component": "liquidity_and_cashflow",
+      "points": 6,
+      "max_points": 25,
+      "reason": "1 active anomaly (1 medium) = 6 points"
+    },
+    {
+      "component": "data_and_compliance_gaps",
+      "points": 0,
+      "max_points": 10,
+      "reason": "risk tolerance known and KYC verified"
+    }
+  ],
+  "anomalies": [
+    {
+      "id": "large_transaction:C002-T0108",
+      "type": "large_transaction",
+      "category": "transaction",
+      "severity": "critical",
+      "evidence": {
+        "transaction": {
+          "id": "C002-T0108",
+          "timestamp": "2026-09-21T02:14",
+          "amount": 18500.0,
+          "type": "transfer",
+          "category": "transfer",
+          "counterparty": "Apex Global Holdings Ltd",
+          "currency": "USD",
+          "country": null
+        },
+        "monthly_income": 12000.0,
+        "share_of_income_pct": 154.2,
+        "threshold_pct": 50.0
+      },
+      "explanation": "USD 18,500.00 transfer to Apex Global Holdings Ltd on 2026-09-21 02:14 equals 154% of monthly income (USD 12,000.00); threshold is 50%.",
+      "rule_or_method": "single debit > 50% of monthly income",
+      "status": "recurring",
+      "times_seen_before": 1,
+      "previously_dismissed": false,
+      "dismissed": false,
+      "original_severity": null,
+      "human_note": null
+    },
+    {
+      "id": "allocation_mismatch:conservative",
+      "type": "allocation_mismatch",
+      "category": "portfolio",
+      "severity": "high",
+      "evidence": {
+        "risk_tolerance": "conservative",
+        "risky_pct": 76.1,
+        "limit_pct": 60.0,
+        "allocation_pct": {
+          "equity": 69.3,
+          "cash": 14.6,
+          "bond": 9.3,
+          "crypto": 6.8
+        }
+      },
+      "explanation": "Equities and crypto make up 76.1% of the portfolio, above the 60% ceiling for a conservative risk profile.",
+      "rule_or_method": "equity + crypto share above the ceiling for the CRM risk tolerance (60%)",
+      "status": "recurring",
+      "times_seen_before": 1,
+      "previously_dismissed": false,
+      "dismissed": false,
+      "original_severity": null,
+      "human_note": null
+    },
+    {
+      "id": "concentration:NVDA",
+      "type": "concentration",
+      "category": "portfolio",
+      "severity": "high",
+      "evidence": {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corp.",
+        "market_value": 252000.0,
+        "weight_pct": 45.0,
+        "threshold_pct": 40.0
+      },
+      "explanation": "NVDA (NVIDIA Corp.) is 45.0% of the portfolio (USD 252,000.00), above the 40% single-position limit.",
+      "rule_or_method": "single non-diversified holding > 40% of portfolio",
+      "status": "recurring",
+      "times_seen_before": 1,
+      "previously_dismissed": false,
+      "dismissed": false,
+      "original_severity": null,
+      "human_note": null
+    },
+    {
+      "id": "new_counterparty_transfer:C002-T0067",
+      "type": "new_counterparty_transfer",
+      "category": "transaction",
+      "severity": "high",
+      "evidence": {
+        "transaction": {
+          "id": "C002-T0067",
+          "timestamp": "2026-08-27T11:20",
+          "amount": 3200.0,
+          "type": "transfer",
+          "category": "transfer",
+          "counterparty": "Kestrel Consulting GmbH",
+          "currency": "EUR",
+          "country": "DE"
+        },
+        "baseline_days": 30,
+        "min_amount": 2000.0
+      },
+      "explanation": "First-ever payment to Kestrel Consulting GmbH: USD 3,200.00 transfer on 2026-08-27 11:20; this counterparty does not appear anywhere in the earlier history.",
+      "rule_or_method": "transfer >= USD 2,000.00 to a counterparty unseen in prior history (after a 30-day baseline)",
+      "status": "recurring",
+      "times_seen_before": 1,
+      "previously_dismissed": false,
+      "dismissed": false,
+      "original_severity": null,
+      "human_note": null
+    },
+    {
+      "id": "new_counterparty_transfer:C002-T0108",
+      "type": "new_counterparty_transfer",
+      "category": "transaction",
+      "severity": "high",
+      "evidence": {
+        "transaction": {
+          "id": "C002-T0108",
+          "timestamp": "2026-09-21T02:14",
+          "amount": 18500.0,
+          "type": "transfer",
+          "category": "transfer",
+          "counterparty": "Apex Global Holdings Ltd",
+          "currency": "USD",
+          "country": null
+        },
+        "baseline_days": 30,
+        "min_amount": 2000.0
+      },
+      "explanation": "First-ever payment to Apex Global Holdings Ltd: USD 18,500.00 transfer on 2026-09-21 02:14; this counterparty does not appear anywhere in the earlier history.",
+      "rule_or_method": "transfer >= USD 2,000.00 to a counterparty unseen in prior history (after a 30-day baseline)",
+      "status": "recurring",
+      "times_seen_before": 1,
+      "previously_dismissed": false,
+      "dismissed": false,
+      "original_severity": null,
+      "human_note": null
+    },
+    {
+      "id": "cross_border_transfer:C002-T0067",
+      "type": "cross_border_transfer",
+      "category": "transaction",
+      "severity": "medium",
+      "evidence": {
+        "transaction": {
+          "id": "C002-T0067",
+          "timestamp": "2026-08-27T11:20",
+          "amount": 3200.0,
+          "type": "transfer",
+          "category": "transfer",
+          "counterparty": "Kestrel Consulting GmbH",
+          "currency": "EUR",
+          "country": "DE"
+        },
+        "foreign_currency": true,
+        "high_risk_country": false
+      },
+      "explanation": "USD 3,200.00 transfer to Kestrel Consulting GmbH (DE) on 2026-08-27 11:20 was instructed in EUR.",
+      "rule_or_method": "transfer in a foreign currency or to a high-risk jurisdiction",
+      "status": "recurring",
+      "times_seen_before": 1,
+      "previously_dismissed": false,
+      "dismissed": false,
+      "original_severity": null,
+      "human_note": null
+    },
+    {
+      "id": "holding_drawdown:TSLA",
+      "type": "holding_drawdown",
+      "category": "portfolio",
+      "severity": "medium",
+      "evidence": {
+        "symbol": "TSLA",
+        "market_value": 72000.0,
+        "reference_value": 100000.0,
+        "reference": "peak",
+        "drawdown_pct": 28.0,
+        "threshold_pct": 20.0
+      },
+      "explanation": "TSLA is down 28.0% from its peak (USD 100,000.00 to USD 72,000.00).",
+      "rule_or_method": "holding drawdown from peak (or cost) > 20%",
+      "status": "recurring",
+      "times_seen_before": 1,
+      "previously_dismissed": false,
+      "dismissed": false,
+      "original_severity": null,
+      "human_note": null
+    },
+    {
+      "id": "spending_trend:2026-09",
+      "type": "spending_trend",
+      "category": "cashflow",
+      "severity": "medium",
+      "evidence": {
+        "month": "2026-09",
+        "previous_month": "2026-08",
+        "spending": 7809.86,
+        "previous_spending": 5586.34,
+        "change_pct": 39.8,
+        "top_increases": {
+          "dining": 866.9,
+          "shopping": 665.71,
+          "health": 560.0
+        }
+      },
+      "explanation": "Spending rose 40% month over month (USD 5,586.34 in 2026-08 to USD 7,809.86 in 2026-09), driven mainly by dining (+USD 866.90), shopping (+USD 665.71), health (+USD 560.00).",
+      "rule_or_method": "month-over-month spending increase > 30%",
+      "status": "recurring",
+      "times_seen_before": 1,
+      "previously_dismissed": false,
+      "dismissed": false,
+      "original_severity": null,
+      "human_note": null
+    },
+    {
+      "id": "unusual_hour:C002-T0108",
+      "type": "unusual_hour",
+      "category": "transaction",
+      "severity": "medium",
+      "evidence": {
+        "transaction": {
+          "id": "C002-T0108",
+          "timestamp": "2026-09-21T02:14",
+          "amount": 18500.0,
+          "type": "transfer",
+          "category": "transfer",
+          "counterparty": "Apex Global Holdings Ltd",
+          "currency": "USD",
+          "country": null
+        },
+        "hour": 2,
+        "window": "00:00-05:00"
+      },
+      "explanation": "USD 18,500.00 transfer to Apex Global Holdings Ltd at 02:14 on 2026-09-21, outside normal activity hours.",
+      "rule_or_method": "debit >= USD 100.00 between 00:00 and 05:00",
+      "status": "recurring",
+      "times_seen_before": 1,
+      "previously_dismissed": false,
+      "dismissed": false,
+      "original_severity": null,
+      "human_note": null
+    },
+    {
+      "id": "velocity_burst:C002-T0088",
+      "type": "velocity_burst",
+      "category": "transaction",
+      "severity": "medium",
+      "evidence": {
+        "transactions": [
+          {
+            "id": "C002-T0088",
+            "timestamp": "2026-09-12T13:05",
+            "amount": 9.99,
+            "type": "card",
+            "category": "digital",
+            "counterparty": "QuickMart Online",
+            "currency": "USD",
+            "country": null
+          },
+          {
+            "id": "C002-T0089",
+            "timestamp": "2026-09-12T13:11",
+            "amount": 24.99,
+            "type": "card",
+            "category": "digital",
+            "counterparty": "GiftCardHub",
+            "currency": "USD",
+            "country": null
+          },
+          {
+            "id": "C002-T0090",
+            "timestamp": "2026-09-12T13:19",
+            "amount": 12.49,
+            "type": "card",
+            "category": "digital",
+            "counterparty": "AppStore",
+            "currency": "USD",
+            "country": null
+          },
+          {
+            "id": "C002-T0091",
+            "timestamp": "2026-09-12T13:26",
+            "amount": 14.99,
+            "type": "card",
+            "category": "digital",
+            "counterparty": "StreamPlus",
+            "currency": "USD",
+            "country": null
+          },
+          {
+            "id": "C002-T0092",
+            "timestamp": "2026-09-12T13:34",
+            "amount": 19.99,
+            "type": "card",
+            "category": "digital",
+            "counterparty": "GameVault",
+            "currency": "USD",
+            "country": null
+          },
+          {
+            "id": "C002-T0093",
+            "timestamp": "2026-09-12T13:41",
+            "amount": 11.49,
+            "type": "card",
+            "category": "digital",
+            "counterparty": "QuickMart Online",
+            "currency": "USD",
+            "country": null
+          }
+        ],
+        "count": 6,
+        "span_minutes": 36,
+        "total": 93.94
+      },
+      "explanation": "6 card payments totalling USD 93.94 within 36 minutes on 2026-09-12 (QuickMart Online, GiftCardHub, AppStore, StreamPlus, GameVault); rapid repeated small charges can indicate card testing or a compromised card.",
+      "rule_or_method": ">= 4 card payments within 60 minutes",
+      "status": "recurring",
+      "times_seen_before": 1,
+      "previously_dismissed": false,
+      "dismissed": false,
+      "original_severity": null,
+      "human_note": null
+    },
+    {
+      "id": "zscore_outlier:C002-T0079",
+      "type": "zscore_outlier",
+      "category": "transaction",
+      "severity": "low",
+      "evidence": {
+        "transaction": {
+          "id": "C002-T0079",
+          "timestamp": "2026-09-05T21:10",
+          "amount": 780.0,
+          "type": "card",
+          "category": "dining",
+          "counterparty": "Le Bernardin",
+          "currency": "USD",
+          "country": null
+        },
+        "z_score": 28.4,
+        "category_mean": 67.29,
+        "category_std": 25.11,
+        "sample_size": 25
+      },
+      "explanation": "USD 780.00 dining payment to Le Bernardin on 2026-09-05 21:10 is 28.4 standard deviations above the client's usual dining spend (mean USD 67.29).",
+      "rule_or_method": "per-category leave-one-out z-score > 3",
+      "status": "recurring",
+      "times_seen_before": 1,
+      "previously_dismissed": false,
+      "dismissed": false,
+      "original_severity": "high",
+      "human_note": "severity set to low by Jordan Patel (Relationship Manager): Same anniversary dinner; keep on record at low severity."
+    },
+    {
+      "id": "duplicate_transaction:C002-T0057",
+      "type": "duplicate_transaction",
+      "category": "transaction",
+      "severity": "medium",
+      "evidence": {
+        "original": {
+          "id": "C002-T0056",
+          "timestamp": "2026-08-19T18:42",
+          "amount": 64.2,
+          "type": "card",
+          "category": "transport",
+          "counterparty": "Shell",
+          "currency": "USD",
+          "country": null
+        },
+        "duplicate": {
+          "id": "C002-T0057",
+          "timestamp": "2026-08-19T18:46",
+          "amount": 64.2,
+          "type": "card",
+          "category": "transport",
+          "counterparty": "Shell",
+          "currency": "USD",
+          "country": null
+        },
+        "minutes_apart": 4.0
+      },
+      "explanation": "Two identical USD 64.20 charges at Shell 4 minutes apart (2026-08-19 18:42 and 18:46); likely a duplicate charge.",
+      "rule_or_method": "same amount and merchant within 10 minutes",
+      "status": "recurring",
+      "times_seen_before": 1,
+      "previously_dismissed": false,
+      "dismissed": true,
+      "original_severity": null,
+      "human_note": "dismissed by Jordan Patel (Relationship Manager): Client confirmed two separate fuel purchases (two cars filled up)."
+    },
+    {
+      "id": "iqr_outlier:C002-T0079",
+      "type": "iqr_outlier",
+      "category": "transaction",
+      "severity": "medium",
+      "evidence": {
+        "transaction": {
+          "id": "C002-T0079",
+          "timestamp": "2026-09-05T21:10",
+          "amount": 780.0,
+          "type": "card",
+          "category": "dining",
+          "counterparty": "Le Bernardin",
+          "currency": "USD",
+          "country": null
+        },
+        "q1": 38.41,
+        "q3": 92.53,
+        "upper_fence": 254.89
+      },
+      "explanation": "Card payment of USD 780.00 at Le Bernardin on 2026-09-05 21:10 is above the upper fence of USD 254.89 for card spending (Q3 + 3 x IQR).",
+      "rule_or_method": "IQR outlier on card amounts (> Q3 + 3 x IQR)",
+      "status": "recurring",
+      "times_seen_before": 1,
+      "previously_dismissed": false,
+      "dismissed": true,
+      "original_severity": null,
+      "human_note": "dismissed by Jordan Patel (Relationship Manager): Anniversary dinner; the client mentioned it in advance."
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "R1",
+      "action": "Contact the client to verify 2 unusual outgoing payment(s), starting with USD 18,500.00 to Apex Global Holdings Ltd on 2026-09-21; escalate to compliance if the client does not recognise them.",
+      "rationale": "First-ever payment to Kestrel Consulting GmbH: USD 3,200.00 transfer on 2026-08-27 11:20; this counterparty does not appear anywhere in the earlier history. First-ever payment to Apex Global Holdings Ltd: USD 18,500.00 transfer on 2026-09-21 02:14; this counterparty does not appear anywhere in the earlier history. (+3 related signal(s).)",
+      "priority": "urgent",
+      "linked_anomalies": [
+        "new_counterparty_transfer:C002-T0067",
+        "new_counterparty_transfer:C002-T0108",
+        "large_transaction:C002-T0108",
+        "cross_border_transfer:C002-T0067",
+        "unusual_hour:C002-T0108"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "id": "R2",
+      "action": "Reduce the NVDA position from 45.0% to below 40% of the portfolio, phasing sales over 3-6 months to manage tax impact.",
+      "rationale": "NVDA (NVIDIA Corp.) is 45.0% of the portfolio (USD 252,000.00), above the 40% single-position limit.",
+      "priority": "high",
+      "linked_anomalies": [
+        "concentration:NVDA"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "id": "R3",
+      "action": "Rebalance toward a conservative allocation (equities and crypto now 76.1% vs a 60% ceiling), or re-confirm the client's risk tolerance and record it in the CRM.",
+      "rationale": "Equities and crypto make up 76.1% of the portfolio, above the 60% ceiling for a conservative risk profile.",
+      "priority": "high",
+      "linked_anomalies": [
+        "allocation_mismatch:conservative"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "id": "R4",
+      "action": "Review flagged card activity with the client: check the 6 rapid card payments on 2026-09-12 for card compromise and consider reissuing the card; confirm the USD 780.00 dining payment at Le Bernardin.",
+      "rationale": "6 card payments totalling USD 93.94 within 36 minutes on 2026-09-12 (QuickMart Online, GiftCardHub, AppStore, StreamPlus, GameVault); rapid repeated small charges can indicate card testing or a compromised card. USD 780.00 dining payment to Le Bernardin on 2026-09-05 21:10 is 28.4 standard deviations above the client's usual dining spend (mean USD 67.29).",
+      "priority": "medium",
+      "linked_anomalies": [
+        "velocity_burst:C002-T0088",
+        "zscore_outlier:C002-T0079"
+      ],
+      "confidence": 0.85
+    },
+    {
+      "id": "R5",
+      "action": "Review the investment case for TSLA (down 28.0%) and decide whether to hold, trim or harvest the tax loss.",
+      "rationale": "TSLA is down 28.0% from its peak (USD 100,000.00 to USD 72,000.00).",
+      "priority": "medium",
+      "linked_anomalies": [
+        "holding_drawdown:TSLA"
+      ],
+      "confidence": 0.8
+    },
+    {
+      "id": "R6",
+      "action": "Review the monthly budget with the client: spending rose 39.8% in 2026-09, led by dining, shopping, health.",
+      "rationale": "Spending rose 40% month over month (USD 5,586.34 in 2026-08 to USD 7,809.86 in 2026-09), driven mainly by dining (+USD 866.90), shopping (+USD 665.71), health (+USD 560.00).",
+      "priority": "medium",
+      "linked_anomalies": [
+        "spending_trend:2026-09"
+      ],
+      "confidence": 0.8
+    }
+  ],
+  "human_review": {
+    "required": true,
+    "outcome": "modified",
+    "trigger_reasons": [
+      "6 high/critical anomalies",
+      "risk score 71 >= threshold 60"
+    ],
+    "mode": "file",
+    "reviewer": "Jordan Patel (Relationship Manager)",
+    "decided_at": "2026-10-15T14:30:16.905890Z",
+    "decisions": [
+      {
+        "action": "dismiss",
+        "anomaly_id": "duplicate_transaction:C002-T0057",
+        "value": null,
+        "note": "Client confirmed two separate fuel purchases (two cars filled up)."
+      },
+      {
+        "action": "dismiss",
+        "anomaly_id": "iqr_outlier:C002-T0079",
+        "value": null,
+        "note": "Anniversary dinner; the client mentioned it in advance."
+      },
+      {
+        "action": "override_severity",
+        "anomaly_id": "zscore_outlier:C002-T0079",
+        "value": "low",
+        "note": "Same anniversary dinner; keep on record at low severity."
+      },
+      {
+        "action": "approve",
+        "anomaly_id": null,
+        "value": null,
+        "note": "Apex transfer escalated to compliance separately."
+      }
+    ],
+    "changes": [
+      "Dismissed duplicate_transaction:C002-T0057 as a false positive (Client confirmed two separate fuel purchases (two cars filled up).)",
+      "Dismissed iqr_outlier:C002-T0079 as a false positive (Anniversary dinner; the client mentioned it in advance.)",
+      "Severity of zscore_outlier:C002-T0079: high -> low (Same anniversary dinner; keep on record at low severity.)",
+      "Risk score after review: 71 -> 71"
+    ]
+  },
+  "memory_context": {
+    "previous_runs": 1,
+    "last_run_at": "2026-10-15T14:30:16.262276Z",
+    "last_risk_score": 71,
+    "risk_score_change": 0,
+    "new_anomalies": [],
+    "recurring_anomalies": [
+      "large_transaction:C002-T0108",
+      "allocation_mismatch:conservative",
+      "concentration:NVDA",
+      "new_counterparty_transfer:C002-T0067",
+      "new_counterparty_transfer:C002-T0108",
+      "cross_border_transfer:C002-T0067",
+      "holding_drawdown:TSLA",
+      "spending_trend:2026-09",
+      "unusual_hour:C002-T0108",
+      "velocity_burst:C002-T0088",
+      "zscore_outlier:C002-T0079",
+      "duplicate_transaction:C002-T0057",
+      "iqr_outlier:C002-T0079"
+    ],
+    "resolved_since_last_run": [],
+    "previously_dismissed": [],
+    "changes_summary": [
+      "Risk score unchanged at 71 since the review on 2026-10-15.",
+      "0 new and 13 recurring anomalies; 0 resolved since then."
+    ]
+  },
+  "execution_trace": [
+    {
+      "step": "fetch_data",
+      "agent": "data_fetcher",
+      "status": "success",
+      "duration_ms": 4.4,
+      "attempts": 1,
+      "note": null
+    },
+    {
+      "step": "analyze",
+      "agent": "analyzer",
+      "status": "success",
+      "duration_ms": 6.6,
+      "attempts": 1,
+      "note": null
+    },
+    {
+      "step": "human_checkpoint",
+      "agent": "hitl",
+      "status": "success",
+      "duration_ms": 0.6,
+      "attempts": 1,
+      "note": null
+    },
+    {
+      "step": "analyze",
+      "agent": "analyzer",
+      "status": "success",
+      "duration_ms": 7.2,
+      "attempts": 1,
+      "note": "re-run after human_checkpoint"
+    },
+    {
+      "step": "advise",
+      "agent": "advisor",
+      "status": "success",
+      "duration_ms": 1.4,
+      "attempts": 1,
+      "note": null
+    },
+    {
+      "step": "persist_memory",
+      "agent": "long_term_memory",
+      "status": "success",
+      "duration_ms": 2.2,
+      "attempts": 1,
+      "note": null
+    }
+  ],
+  "routing_decisions": [
+    "plan: execution plan: fetch_data -> analyze -> human_checkpoint -> advise -> persist_memory",
+    "proceed: fetch_data succeeded -> routing to analyze",
+    "proceed: analyze succeeded -> routing to human_checkpoint",
+    "pause_for_review: 6 high/critical anomalies; risk score 71 >= threshold 60 -> pausing for human review (file mode)",
+    "rerun_step: human_checkpoint changed the inputs of analyze (apply the advisor's dismissals and overrides) -> re-running analyze",
+    "proceed: human_checkpoint succeeded -> routing to advise",
+    "proceed: advise succeeded -> routing to persist_memory",
+    "proceed: persist_memory succeeded -> finalizing the report"
+  ],
+  "llm_used": "rule_based",
+  "errors": [],
+  "warnings": [],
+  "log_file": "logs/run_20261015T213016-50541c.jsonl"
+}

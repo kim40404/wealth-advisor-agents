@@ -1,0 +1,402 @@
+$ python main.py --all --auto-approve
+21:30:16 INFO    [orchestrator] run_started: run started for client C001
+21:30:16 INFO    [orchestrator] memory_loaded: loaded 0 past run(s) and 0 advisor decision(s)
+21:30:16 INFO    [orchestrator] routing_decision: execution plan: fetch_data -> analyze -> human_checkpoint -> advise -> persist_memory
+21:30:16 INFO    [data_fetcher:fetch_data] step_started: fetch_data -> data_fetcher
+21:30:16 INFO    [data_fetcher:fetch_data] tool_call: client_data ok after 1 attempt(s) (2 ms)
+21:30:16 INFO    [data_fetcher:fetch_data] tool_call: crm ok after 1 attempt(s) (0 ms)
+21:30:16 INFO    [data_fetcher:fetch_data] tool_call: market_data ok after 1 attempt(s) (0 ms)
+21:30:16 INFO    [data_fetcher:fetch_data] step_completed: fetch_data finished: success (6 ms)
+21:30:16 INFO    [orchestrator] routing_decision: fetch_data succeeded -> routing to analyze
+21:30:16 INFO    [analyzer:analyze] step_started: analyze -> analyzer
+21:30:16 INFO    [analyzer:analyze] tool_call: anomaly_detection ok after 1 attempt(s) (5 ms)
+21:30:16 INFO    [analyzer:analyze] risk_scored: risk score 0/100 from 0 active anomalies
+21:30:16 INFO    [analyzer:analyze] step_completed: analyze finished: success (6 ms)
+21:30:16 INFO    [orchestrator] routing_decision: analyze succeeded -> routing to human_checkpoint
+21:30:16 INFO    [hitl:human_checkpoint] step_started: human_checkpoint -> hitl
+21:30:16 INFO    [hitl:human_checkpoint] routing_decision: no high/critical anomalies and risk score 0 < 60 -> no human review needed
+21:30:16 INFO    [hitl:human_checkpoint] step_completed: human_checkpoint finished: success (0 ms)
+21:30:16 INFO    [orchestrator] routing_decision: human_checkpoint succeeded -> routing to advise
+21:30:16 INFO    [advisor:advise] step_started: advise -> advisor
+21:30:16 INFO    [advisor:advise] fallback_used: using the rule-based narrative: no LLM configured (GROQ_API_KEY not set)
+21:30:16 INFO    [advisor:advise] tool_call: llm ok after 1 attempt(s) (1 ms)
+21:30:16 INFO    [advisor:advise] step_completed: advise finished: success (1 ms)
+21:30:16 INFO    [orchestrator] routing_decision: advise succeeded -> routing to persist_memory
+21:30:16 INFO    [long_term_memory:persist_memory] step_started: persist_memory -> long_term_memory
+21:30:16 INFO    [long_term_memory:persist_memory] memory_saved: saved run summary; 1 run(s) on record
+21:30:16 INFO    [long_term_memory:persist_memory] step_completed: persist_memory finished: success (2 ms)
+21:30:16 INFO    [orchestrator] routing_decision: persist_memory succeeded -> finalizing the report
+21:30:16 INFO    [orchestrator] run_completed: run finished: status=success confidence=1.0 risk_score=0 (27 ms)
+
+==============================================================================
+Sarah Chen (C001)   run 20261015T213016-876344
+Status: SUCCESS | Confidence: 1.00 | Risk score: 0/100 | Narrative: rule_based
+Anomalies: 0 active (none); 0 suppressed by advisor | Human review: not_required
+Top recommendations:
+  R1 [LOW] Keep the current allocation and rebalance at the next scheduled review.
+  R2 [LOW] Confirm progress toward the client's goal: Buy a family home within 5 years.
+  R3 [LOW] Maintain the 51.9% savings rate and direct surplus cash flow to long-term investments.
+
+Execution trace:
+  step              agent             status    attempts      duration
+  fetch_data        data_fetcher      success          1        5.5 ms
+  analyze           analyzer          success          1        6.2 ms
+  human_checkpoint  hitl              success          1        0.1 ms
+  advise            advisor           success          1        1.2 ms
+  persist_memory    long_term_memory  success          1        1.8 ms
+
+Report: samples/output/C001_report.json | samples/output/C001_report.md
+Log:    logs/run_20261015T213016-876344.jsonl
+==============================================================================
+21:30:16 INFO    [orchestrator] run_started: run started for client C002
+21:30:16 INFO    [orchestrator] memory_loaded: loaded 0 past run(s) and 0 advisor decision(s)
+21:30:16 INFO    [orchestrator] routing_decision: execution plan: fetch_data -> analyze -> human_checkpoint -> advise -> persist_memory
+21:30:16 INFO    [data_fetcher:fetch_data] step_started: fetch_data -> data_fetcher
+21:30:16 INFO    [data_fetcher:fetch_data] tool_call: client_data ok after 1 attempt(s) (1 ms)
+21:30:16 INFO    [data_fetcher:fetch_data] tool_call: crm ok after 1 attempt(s) (0 ms)
+21:30:16 INFO    [data_fetcher:fetch_data] tool_call: market_data ok after 1 attempt(s) (0 ms)
+21:30:16 INFO    [data_fetcher:fetch_data] step_completed: fetch_data finished: success (3 ms)
+21:30:16 INFO    [orchestrator] routing_decision: fetch_data succeeded -> routing to analyze
+21:30:16 INFO    [analyzer:analyze] step_started: analyze -> analyzer
+21:30:16 INFO    [analyzer:analyze] tool_call: anomaly_detection ok after 1 attempt(s) (5 ms)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: CRITICAL large_transaction (new)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: HIGH allocation_mismatch (new)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: HIGH concentration (new)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: HIGH new_counterparty_transfer (new)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: HIGH new_counterparty_transfer (new)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: HIGH zscore_outlier (new)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: MEDIUM cross_border_transfer (new)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: MEDIUM duplicate_transaction (new)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: MEDIUM holding_drawdown (new)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: MEDIUM iqr_outlier (new)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: MEDIUM spending_trend (new)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: MEDIUM unusual_hour (new)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: MEDIUM velocity_burst (new)
+21:30:16 INFO    [analyzer:analyze] risk_scored: risk score 71/100 from 13 active anomalies
+21:30:16 INFO    [analyzer:analyze] step_completed: analyze finished: success (7 ms)
+21:30:16 INFO    [orchestrator] routing_decision: analyze succeeded -> routing to human_checkpoint
+21:30:16 INFO    [hitl:human_checkpoint] step_started: human_checkpoint -> hitl
+21:30:16 INFO    [hitl:human_checkpoint] routing_decision: 6 high/critical anomalies; risk score 71 >= threshold 60 -> pausing for human review (auto mode)
+21:30:16 INFO    [hitl:human_checkpoint] human_decision: auto-approve: approve
+21:30:16 INFO    [hitl:human_checkpoint] step_completed: human_checkpoint finished: success (0 ms)
+21:30:16 INFO    [orchestrator] routing_decision: human_checkpoint succeeded -> routing to advise
+21:30:16 INFO    [advisor:advise] step_started: advise -> advisor
+21:30:16 INFO    [advisor:advise] fallback_used: using the rule-based narrative: no LLM configured (GROQ_API_KEY not set)
+21:30:16 INFO    [advisor:advise] tool_call: llm ok after 1 attempt(s) (1 ms)
+21:30:16 INFO    [advisor:advise] step_completed: advise finished: success (1 ms)
+21:30:16 INFO    [orchestrator] routing_decision: advise succeeded -> routing to persist_memory
+21:30:16 INFO    [long_term_memory:persist_memory] step_started: persist_memory -> long_term_memory
+21:30:16 INFO    [long_term_memory:persist_memory] memory_saved: saved run summary; 1 run(s) on record
+21:30:16 INFO    [long_term_memory:persist_memory] step_completed: persist_memory finished: success (2 ms)
+21:30:16 INFO    [orchestrator] routing_decision: persist_memory succeeded -> finalizing the report
+21:30:16 INFO    [orchestrator] run_completed: run finished: status=success confidence=1.0 risk_score=71 (16 ms)
+
+==============================================================================
+Marcus Webb (C002)   run 20261015T213016-b2b990
+Status: SUCCESS | Confidence: 1.00 | Risk score: 71/100 | Narrative: rule_based
+Anomalies: 13 active (1 critical, 5 high, 7 medium); 0 suppressed by advisor | Human review: approved by auto-approve
+Top recommendations:
+  R1 [URGENT] Contact the client to verify 2 unusual outgoing payment(s), starting with USD 18,500.00 to [...]
+  R2 [HIGH] Review flagged card activity with the client: dispute the duplicate USD 64.20 charge at Shell; [...]
+  R3 [HIGH] Reduce the NVDA position from 45.0% to below 40% of the portfolio, phasing sales over 3-6 [...]
+
+Execution trace:
+  step              agent             status    attempts      duration
+  fetch_data        data_fetcher      success          1        3.3 ms
+  analyze           analyzer          success          1        6.7 ms
+  human_checkpoint  hitl              success          1        0.2 ms
+  advise            advisor           success          1        1.2 ms
+  persist_memory    long_term_memory  success          1        2.3 ms
+
+Report: samples/output/C002_report.json | samples/output/C002_report.md
+Log:    logs/run_20261015T213016-b2b990.jsonl
+==============================================================================
+21:30:16 INFO    [orchestrator] run_started: run started for client C003
+21:30:16 INFO    [orchestrator] memory_loaded: loaded 0 past run(s) and 0 advisor decision(s)
+21:30:16 INFO    [orchestrator] routing_decision: execution plan: fetch_data -> analyze -> human_checkpoint -> advise -> persist_memory
+21:30:16 INFO    [data_fetcher:fetch_data] step_started: fetch_data -> data_fetcher
+21:30:16 INFO    [data_fetcher:fetch_data] tool_call: client_data ok after 1 attempt(s) (1 ms)
+21:30:16 WARNING [data_fetcher:fetch_data] data_quality_issue: transactions: amount: Field required
+21:30:16 WARNING [data_fetcher:fetch_data] data_quality_issue: transactions: id: Field required
+21:30:16 WARNING [data_fetcher:fetch_data] data_quality_issue: transactions: timestamp: Field required
+21:30:16 WARNING [data_fetcher:fetch_data] data_quality_issue: transactions: type: Input should be 'card', 'direct_debit', 'transfer', 'deposit', 'atm' or 'fee'
+21:30:16 WARNING [data_fetcher:fetch_data] data_quality_issue: transactions: currency: Value error, unknown currency 'XYZ'
+21:30:16 WARNING [data_fetcher:fetch_data] data_quality_issue: transactions: timestamp: Input should be a valid datetime or date, month value is outside expected range of 1-12
+21:30:16 WARNING [data_fetcher:fetch_data] data_quality_issue: transactions: amount: Input should be a valid number, unable to parse string as a number
+21:30:16 WARNING [data_fetcher:fetch_data] data_quality_issue: transactions: duplicate transaction id; keeping the first occurrence
+21:30:16 WARNING [data_fetcher:fetch_data] data_quality_issue: transactions: amount: Input should be greater than 0
+21:30:16 WARNING [data_fetcher:fetch_data] data_quality_issue: holdings: market_value: Input should be greater than or equal to 0
+21:30:16 WARNING [data_fetcher:fetch_data] data_quality_issue: holdings: asset_class: Field required
+21:30:16 WARNING [data_fetcher:fetch_data] tool_failed: crm failed: no CRM record for client 'C003' (0 ms)
+21:30:16 WARNING [data_fetcher:fetch_data] fallback_used: no CRM record for this client -> default CRM profile
+21:30:16 INFO    [data_fetcher:fetch_data] tool_call: market_data ok after 1 attempt(s) (0 ms)
+21:30:16 INFO    [data_fetcher:fetch_data] step_completed: fetch_data finished: partial (3 ms)
+21:30:16 INFO    [orchestrator] routing_decision: fetch_data returned partial results (transactions: amount: Field required (record C003-T9001); transactions: id: Field required; +10 more) -> continuing with partial data, confidence lowered to 0.56
+21:30:16 INFO    [analyzer:analyze] step_started: analyze -> analyzer
+21:30:16 INFO    [analyzer:analyze] tool_call: anomaly_detection ok after 1 attempt(s) (2 ms)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: HIGH holding_drawdown (new)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: HIGH low_cash_buffer (new)
+21:30:16 INFO    [analyzer:analyze] risk_scored: risk score 34/100 from 2 active anomalies
+21:30:16 INFO    [analyzer:analyze] step_completed: analyze finished: success (3 ms)
+21:30:16 INFO    [orchestrator] routing_decision: analyze succeeded -> routing to human_checkpoint
+21:30:16 INFO    [hitl:human_checkpoint] step_started: human_checkpoint -> hitl
+21:30:16 INFO    [hitl:human_checkpoint] routing_decision: 2 high/critical anomalies -> pausing for human review (auto mode)
+21:30:16 INFO    [hitl:human_checkpoint] human_decision: auto-approve: approve
+21:30:16 INFO    [hitl:human_checkpoint] step_completed: human_checkpoint finished: success (0 ms)
+21:30:16 INFO    [orchestrator] routing_decision: human_checkpoint succeeded -> routing to advise
+21:30:16 INFO    [advisor:advise] step_started: advise -> advisor
+21:30:16 INFO    [advisor:advise] fallback_used: using the rule-based narrative: no LLM configured (GROQ_API_KEY not set)
+21:30:16 INFO    [advisor:advise] tool_call: llm ok after 1 attempt(s) (1 ms)
+21:30:16 INFO    [advisor:advise] step_completed: advise finished: success (1 ms)
+21:30:16 INFO    [orchestrator] routing_decision: advise succeeded -> routing to persist_memory
+21:30:16 INFO    [long_term_memory:persist_memory] step_started: persist_memory -> long_term_memory
+21:30:16 INFO    [long_term_memory:persist_memory] memory_saved: saved run summary; 1 run(s) on record
+21:30:16 INFO    [long_term_memory:persist_memory] step_completed: persist_memory finished: success (2 ms)
+21:30:16 INFO    [orchestrator] routing_decision: persist_memory succeeded -> finalizing the report
+21:30:16 INFO    [orchestrator] run_completed: run finished: status=partial confidence=0.56 risk_score=34 (12 ms)
+
+==============================================================================
+Daniel Okafor (C003)   run 20261015T213016-3c1e77
+Status: PARTIAL | Confidence: 0.56 | Risk score: 34/100 | Narrative: rule_based
+Anomalies: 2 active (2 high); 0 suppressed by advisor | Human review: approved by auto-approve
+Top recommendations:
+  R1 [HIGH] Review the investment case for ETH (down 47.1%) and decide whether to hold, trim or harvest [...]
+  R2 [HIGH] Build the emergency fund to at least 3 months of spending (about USD 6,864.09); it currently [...]
+  R3 [HIGH] Complete the client's CRM profile (risk tolerance, goals, KYC) before acting on suitability- [...]
+
+Execution trace:
+  step              agent             status    attempts      duration
+  fetch_data        data_fetcher      partial          1        3.3 ms
+  analyze           analyzer          success          1        3.2 ms
+  human_checkpoint  hitl              success          1        0.2 ms
+  advise            advisor           success          1        1.1 ms
+  persist_memory    long_term_memory  success          1        1.8 ms
+
+Report: samples/output/C003_report.json | samples/output/C003_report.md
+Log:    logs/run_20261015T213016-3c1e77.jsonl
+==============================================================================
+
+$ python main.py --client C002 --decisions samples/input/decisions_C002.json --output-dir samples/output/with_decisions
+21:30:16 INFO    [orchestrator] run_started: run started for client C002
+21:30:16 INFO    [orchestrator] memory_loaded: loaded 1 past run(s) and 1 advisor decision(s)
+21:30:16 INFO    [orchestrator] routing_decision: execution plan: fetch_data -> analyze -> human_checkpoint -> advise -> persist_memory
+21:30:16 INFO    [data_fetcher:fetch_data] step_started: fetch_data -> data_fetcher
+21:30:16 INFO    [data_fetcher:fetch_data] tool_call: client_data ok after 1 attempt(s) (2 ms)
+21:30:16 INFO    [data_fetcher:fetch_data] tool_call: crm ok after 1 attempt(s) (0 ms)
+21:30:16 INFO    [data_fetcher:fetch_data] tool_call: market_data ok after 1 attempt(s) (0 ms)
+21:30:16 INFO    [data_fetcher:fetch_data] step_completed: fetch_data finished: success (4 ms)
+21:30:16 INFO    [orchestrator] routing_decision: fetch_data succeeded -> routing to analyze
+21:30:16 INFO    [analyzer:analyze] step_started: analyze -> analyzer
+21:30:16 INFO    [analyzer:analyze] tool_call: anomaly_detection ok after 1 attempt(s) (4 ms)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: CRITICAL large_transaction (recurring)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: HIGH allocation_mismatch (recurring)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: HIGH concentration (recurring)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: HIGH new_counterparty_transfer (recurring)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: HIGH new_counterparty_transfer (recurring)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: HIGH zscore_outlier (recurring)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: MEDIUM cross_border_transfer (recurring)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: MEDIUM duplicate_transaction (recurring)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: MEDIUM holding_drawdown (recurring)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: MEDIUM iqr_outlier (recurring)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: MEDIUM spending_trend (recurring)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: MEDIUM unusual_hour (recurring)
+21:30:16 INFO    [analyzer:analyze] anomaly_detected: MEDIUM velocity_burst (recurring)
+21:30:16 INFO    [analyzer:analyze] risk_scored: risk score 71/100 from 13 active anomalies
+21:30:16 INFO    [analyzer:analyze] step_completed: analyze finished: success (7 ms)
+21:30:16 INFO    [orchestrator] routing_decision: analyze succeeded -> routing to human_checkpoint
+21:30:16 INFO    [hitl:human_checkpoint] step_started: human_checkpoint -> hitl
+21:30:16 INFO    [hitl:human_checkpoint] routing_decision: 6 high/critical anomalies; risk score 71 >= threshold 60 -> pausing for human review (file mode)
+21:30:16 INFO    [hitl:human_checkpoint] human_decision: Jordan Patel (Relationship Manager): dismiss duplicate_transaction:C002-T0057
+21:30:16 INFO    [hitl:human_checkpoint] human_decision: Jordan Patel (Relationship Manager): dismiss iqr_outlier:C002-T0079
+21:30:16 INFO    [hitl:human_checkpoint] human_decision: Jordan Patel (Relationship Manager): override_severity zscore_outlier:C002-T0079
+21:30:16 INFO    [hitl:human_checkpoint] human_decision: Jordan Patel (Relationship Manager): approve
+21:30:16 INFO    [hitl:human_checkpoint] step_completed: human_checkpoint finished: success (1 ms)
+21:30:16 INFO    [orchestrator] routing_decision: human_checkpoint changed the inputs of analyze (apply the advisor's dismissals and overrides) -> re-running analyze
+21:30:16 INFO    [analyzer:analyze] step_started: analyze -> analyzer
+21:30:16 INFO    [analyzer:analyze] tool_call: anomaly_detection ok after 1 attempt(s) (5 ms)
+21:30:16 INFO    [analyzer:analyze] risk_scored: risk score 71/100 from 11 active anomalies
+21:30:16 INFO    [analyzer:analyze] step_completed: analyze finished: success (7 ms)
+21:30:16 INFO    [orchestrator] routing_decision: human_checkpoint succeeded -> routing to advise
+21:30:16 INFO    [advisor:advise] step_started: advise -> advisor
+21:30:16 INFO    [advisor:advise] fallback_used: using the rule-based narrative: no LLM configured (GROQ_API_KEY not set)
+21:30:16 INFO    [advisor:advise] tool_call: llm ok after 1 attempt(s) (1 ms)
+21:30:16 INFO    [advisor:advise] step_completed: advise finished: success (1 ms)
+21:30:16 INFO    [orchestrator] routing_decision: advise succeeded -> routing to persist_memory
+21:30:16 INFO    [long_term_memory:persist_memory] step_started: persist_memory -> long_term_memory
+21:30:16 INFO    [long_term_memory:persist_memory] memory_saved: saved run summary; 2 run(s) on record
+21:30:16 INFO    [long_term_memory:persist_memory] step_completed: persist_memory finished: success (2 ms)
+21:30:16 INFO    [orchestrator] routing_decision: persist_memory succeeded -> finalizing the report
+21:30:16 INFO    [orchestrator] run_completed: run finished: status=success confidence=1.0 risk_score=71 (37 ms)
+
+==============================================================================
+Marcus Webb (C002)   run 20261015T213016-50541c
+Status: SUCCESS | Confidence: 1.00 | Risk score: 71/100 | Narrative: rule_based
+Anomalies: 11 active (1 critical, 4 high, 5 medium, 1 low); 2 suppressed by advisor | Human review: modified by Jordan Patel (Relationship Manager)
+Top recommendations:
+  R1 [URGENT] Contact the client to verify 2 unusual outgoing payment(s), starting with USD 18,500.00 to [...]
+  R2 [HIGH] Reduce the NVDA position from 45.0% to below 40% of the portfolio, phasing sales over 3-6 [...]
+  R3 [HIGH] Rebalance toward a conservative allocation (equities and crypto now 76.1% vs a 60% ceiling), [...]
+
+Execution trace:
+  step              agent             status    attempts      duration
+  fetch_data        data_fetcher      success          1        4.4 ms
+  analyze           analyzer          success          1        6.6 ms
+  human_checkpoint  hitl              success          1        0.6 ms
+  analyze           analyzer          success          1        7.2 ms  (re-run after human_checkpoint)
+  advise            advisor           success          1        1.4 ms
+  persist_memory    long_term_memory  success          1        2.2 ms
+
+Report: samples/output/with_decisions/C002_report.json | samples/output/with_decisions/C002_report.md
+Log:    logs/run_20261015T213016-50541c.jsonl
+==============================================================================
+
+$ python main.py --client C002 --auto-approve --output-dir samples/output/rerun_after_review
+21:30:17 INFO    [orchestrator] run_started: run started for client C002
+21:30:17 INFO    [orchestrator] memory_loaded: loaded 2 past run(s) and 5 advisor decision(s)
+21:30:17 INFO    [orchestrator] routing_decision: execution plan: fetch_data -> analyze -> human_checkpoint -> advise -> persist_memory
+21:30:17 INFO    [data_fetcher:fetch_data] step_started: fetch_data -> data_fetcher
+21:30:17 INFO    [data_fetcher:fetch_data] tool_call: client_data ok after 1 attempt(s) (3 ms)
+21:30:17 INFO    [data_fetcher:fetch_data] tool_call: crm ok after 1 attempt(s) (0 ms)
+21:30:17 INFO    [data_fetcher:fetch_data] tool_call: market_data ok after 1 attempt(s) (1 ms)
+21:30:17 INFO    [data_fetcher:fetch_data] step_completed: fetch_data finished: success (5 ms)
+21:30:17 INFO    [orchestrator] routing_decision: fetch_data succeeded -> routing to analyze
+21:30:17 INFO    [analyzer:analyze] step_started: analyze -> analyzer
+21:30:17 INFO    [analyzer:analyze] tool_call: anomaly_detection ok after 1 attempt(s) (5 ms)
+21:30:17 INFO    [analyzer:analyze] anomaly_detected: CRITICAL large_transaction (recurring)
+21:30:17 INFO    [analyzer:analyze] anomaly_detected: HIGH allocation_mismatch (recurring)
+21:30:17 INFO    [analyzer:analyze] anomaly_detected: HIGH concentration (recurring)
+21:30:17 INFO    [analyzer:analyze] anomaly_detected: HIGH new_counterparty_transfer (recurring)
+21:30:17 INFO    [analyzer:analyze] anomaly_detected: HIGH new_counterparty_transfer (recurring)
+21:30:17 INFO    [analyzer:analyze] anomaly_detected: MEDIUM cross_border_transfer (recurring)
+21:30:17 INFO    [analyzer:analyze] anomaly_detected: MEDIUM holding_drawdown (recurring)
+21:30:17 INFO    [analyzer:analyze] anomaly_detected: MEDIUM spending_trend (recurring)
+21:30:17 INFO    [analyzer:analyze] anomaly_detected: MEDIUM unusual_hour (recurring)
+21:30:17 INFO    [analyzer:analyze] anomaly_detected: MEDIUM velocity_burst (recurring)
+21:30:17 INFO    [analyzer:analyze] anomaly_detected: LOW zscore_outlier (recurring)
+21:30:17 INFO    [analyzer:analyze] risk_scored: risk score 71/100 from 11 active anomalies
+21:30:17 INFO    [analyzer:analyze] step_completed: analyze finished: success (7 ms)
+21:30:17 INFO    [orchestrator] routing_decision: analyze succeeded -> routing to human_checkpoint
+21:30:17 INFO    [hitl:human_checkpoint] step_started: human_checkpoint -> hitl
+21:30:17 INFO    [hitl:human_checkpoint] routing_decision: 5 high/critical anomalies; risk score 71 >= threshold 60 -> pausing for human review (auto mode)
+21:30:17 INFO    [hitl:human_checkpoint] human_decision: auto-approve: approve
+21:30:17 INFO    [hitl:human_checkpoint] step_completed: human_checkpoint finished: success (0 ms)
+21:30:17 INFO    [orchestrator] routing_decision: human_checkpoint succeeded -> routing to advise
+21:30:17 INFO    [advisor:advise] step_started: advise -> advisor
+21:30:17 INFO    [advisor:advise] fallback_used: using the rule-based narrative: no LLM configured (GROQ_API_KEY not set)
+21:30:17 INFO    [advisor:advise] tool_call: llm ok after 1 attempt(s) (2 ms)
+21:30:17 INFO    [advisor:advise] step_completed: advise finished: success (2 ms)
+21:30:17 INFO    [orchestrator] routing_decision: advise succeeded -> routing to persist_memory
+21:30:17 INFO    [long_term_memory:persist_memory] step_started: persist_memory -> long_term_memory
+21:30:17 INFO    [long_term_memory:persist_memory] memory_saved: saved run summary; 3 run(s) on record
+21:30:17 INFO    [long_term_memory:persist_memory] step_completed: persist_memory finished: success (2 ms)
+21:30:17 INFO    [orchestrator] routing_decision: persist_memory succeeded -> finalizing the report
+21:30:17 INFO    [orchestrator] run_completed: run finished: status=success confidence=1.0 risk_score=71 (39 ms)
+
+==============================================================================
+Marcus Webb (C002)   run 20261015T213017-219a54
+Status: SUCCESS | Confidence: 1.00 | Risk score: 71/100 | Narrative: rule_based
+Anomalies: 11 active (1 critical, 4 high, 5 medium, 1 low); 2 suppressed by advisor | Human review: approved by auto-approve
+Top recommendations:
+  R1 [URGENT] Contact the client to verify 2 unusual outgoing payment(s), starting with USD 18,500.00 to [...]
+  R2 [HIGH] Reduce the NVDA position from 45.0% to below 40% of the portfolio, phasing sales over 3-6 [...]
+  R3 [HIGH] Rebalance toward a conservative allocation (equities and crypto now 76.1% vs a 60% ceiling), [...]
+
+Execution trace:
+  step              agent             status    attempts      duration
+  fetch_data        data_fetcher      success          1        5.3 ms
+  analyze           analyzer          success          1        7.4 ms
+  human_checkpoint  hitl              success          1        0.2 ms
+  advise            advisor           success          1        2.0 ms
+  persist_memory    long_term_memory  success          1        1.9 ms
+
+Report: samples/output/rerun_after_review/C002_report.json | samples/output/rerun_after_review/C002_report.md
+Log:    logs/run_20261015T213017-219a54.jsonl
+==============================================================================
+
+$ python main.py --client C001 --auto-approve --simulate-failures crm_failure_rate=0.7 --output-dir samples/output/crm_failure
+21:30:18 INFO    [orchestrator] run_started: run started for client C001
+21:30:18 INFO    [orchestrator] memory_loaded: loaded 1 past run(s) and 0 advisor decision(s)
+21:30:18 INFO    [orchestrator] routing_decision: execution plan: fetch_data -> analyze -> human_checkpoint -> advise -> persist_memory
+21:30:18 INFO    [data_fetcher:fetch_data] step_started: fetch_data -> data_fetcher
+21:30:18 INFO    [data_fetcher:fetch_data] tool_call: client_data ok after 1 attempt(s) (2 ms)
+21:30:18 WARNING [data_fetcher:fetch_data] tool_retry: crm attempt 1 failed (CRM API returned 503 Service Unavailable (simulated)); retrying in 0.18s
+21:30:18 WARNING [data_fetcher:fetch_data] tool_retry: crm attempt 2 failed (CRM API returned 503 Service Unavailable (simulated)); retrying in 0.27s
+21:30:18 WARNING [data_fetcher:fetch_data] tool_failed: crm failed: CRM API returned 503 Service Unavailable (simulated) (454 ms)
+21:30:18 WARNING [data_fetcher:fetch_data] fallback_used: CRM unavailable after 3 attempt(s): CRM API returned 503 Service Unavailable (simulated) -> default CRM profile
+21:30:18 INFO    [data_fetcher:fetch_data] tool_call: market_data ok after 1 attempt(s) (0 ms)
+21:30:18 INFO    [data_fetcher:fetch_data] step_completed: fetch_data finished: partial (458 ms)
+21:30:18 INFO    [orchestrator] routing_decision: fetch_data returned partial results (crm: CRM unavailable after 3 attempt(s): CRM API returned 503 Service Unavailable (simulated); using a default profile (risk_tolerance=unknown)) -> continuing with partial data, confidence lowered to 0.80
+21:30:18 INFO    [analyzer:analyze] step_started: analyze -> analyzer
+21:30:18 INFO    [analyzer:analyze] tool_call: anomaly_detection ok after 1 attempt(s) (4 ms)
+21:30:18 INFO    [analyzer:analyze] risk_scored: risk score 10/100 from 0 active anomalies
+21:30:18 INFO    [analyzer:analyze] step_completed: analyze finished: success (5 ms)
+21:30:18 INFO    [orchestrator] routing_decision: analyze succeeded -> routing to human_checkpoint
+21:30:18 INFO    [hitl:human_checkpoint] step_started: human_checkpoint -> hitl
+21:30:18 INFO    [hitl:human_checkpoint] routing_decision: no high/critical anomalies and risk score 10 < 60 -> no human review needed
+21:30:18 INFO    [hitl:human_checkpoint] step_completed: human_checkpoint finished: success (0 ms)
+21:30:18 INFO    [orchestrator] routing_decision: human_checkpoint succeeded -> routing to advise
+21:30:18 INFO    [advisor:advise] step_started: advise -> advisor
+21:30:18 INFO    [advisor:advise] fallback_used: using the rule-based narrative: no LLM configured (GROQ_API_KEY not set)
+21:30:18 INFO    [advisor:advise] tool_call: llm ok after 1 attempt(s) (0 ms)
+21:30:18 INFO    [advisor:advise] step_completed: advise finished: success (1 ms)
+21:30:18 INFO    [orchestrator] routing_decision: advise succeeded -> routing to persist_memory
+21:30:18 INFO    [long_term_memory:persist_memory] step_started: persist_memory -> long_term_memory
+21:30:18 INFO    [long_term_memory:persist_memory] memory_saved: saved run summary; 2 run(s) on record
+21:30:18 INFO    [long_term_memory:persist_memory] step_completed: persist_memory finished: success (3 ms)
+21:30:18 INFO    [orchestrator] routing_decision: persist_memory succeeded -> finalizing the report
+21:30:18 INFO    [orchestrator] run_completed: run finished: status=partial confidence=0.8 risk_score=10 (489 ms)
+
+==============================================================================
+Sarah Chen (C001)   run 20261015T213018-6f75a6
+Status: PARTIAL | Confidence: 0.80 | Risk score: 10/100 | Narrative: rule_based
+Anomalies: 0 active (none); 0 suppressed by advisor | Human review: not_required
+Top recommendations:
+  R1 [HIGH] Complete the client's CRM profile (risk tolerance, goals, KYC) before acting on suitability- [...]
+  R2 [LOW] Keep the current allocation and rebalance at the next scheduled review.
+  R3 [LOW] Maintain the 51.9% savings rate and direct surplus cash flow to long-term investments.
+
+Execution trace:
+  step              agent             status    attempts      duration
+  fetch_data        data_fetcher      partial          1      457.5 ms
+  analyze           analyzer          success          1        5.2 ms
+  human_checkpoint  hitl              success          1        0.5 ms
+  advise            advisor           success          1        0.6 ms
+  persist_memory    long_term_memory  success          1        2.8 ms
+
+Report: samples/output/crm_failure/C001_report.json | samples/output/crm_failure/C001_report.md
+Log:    logs/run_20261015T213018-6f75a6.jsonl
+==============================================================================
+
+$ python main.py --client C999 --auto-approve --output-dir samples/output/errors
+21:30:19 INFO    [orchestrator] run_started: run started for client C999
+21:30:19 INFO    [orchestrator] memory_loaded: loaded 0 past run(s) and 0 advisor decision(s)
+21:30:19 INFO    [orchestrator] routing_decision: execution plan: fetch_data -> analyze -> human_checkpoint -> advise -> persist_memory
+21:30:19 INFO    [data_fetcher:fetch_data] step_started: fetch_data -> data_fetcher
+21:30:19 WARNING [data_fetcher:fetch_data] tool_failed: client_data failed: no data file for client 'C999' (2 ms)
+21:30:19 WARNING [data_fetcher:fetch_data] step_completed: fetch_data finished: failed (2 ms)
+21:30:19 INFO    [orchestrator] routing_decision: fetch_data failed (could not load client data: no data file for client 'C999') -> aborting the run with an error report
+21:30:19 INFO    [orchestrator] routing_decision: analyze skipped: run aborted
+21:30:19 INFO    [orchestrator] routing_decision: human_checkpoint skipped: run aborted
+21:30:19 INFO    [orchestrator] routing_decision: advise skipped: run aborted
+21:30:19 INFO    [orchestrator] routing_decision: persist_memory skipped: run aborted
+21:30:19 INFO    [orchestrator] run_completed: run finished: status=failed confidence=0.0 risk_score=None (12 ms)
+
+==============================================================================
+Unknown client (C999)   run 20261015T213019-40f0c6
+Status: FAILED | Confidence: 0.00 | Risk score: n/a | Narrative: none
+Anomalies: 0 active (none); 0 suppressed by advisor | Human review: not_reached
+Errors:
+  - could not load client data: no data file for client 'C999'
+
+Execution trace:
+  step              agent             status    attempts      duration
+  fetch_data        data_fetcher      failed           1        2.5 ms
+  analyze           analyzer          skipped          0        0.0 ms  (run aborted)
+  human_checkpoint  hitl              skipped          0        0.0 ms  (run aborted)
+  advise            advisor           skipped          0        0.0 ms  (run aborted)
+  persist_memory    long_term_memory  skipped          0        0.0 ms  (run aborted)
+
+Report: samples/output/errors/C999_report.json | samples/output/errors/C999_report.md
+Log:    logs/run_20261015T213019-40f0c6.jsonl
+==============================================================================
+(exit code 1)

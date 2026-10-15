@@ -1,0 +1,26 @@
+{
+  "client_id": "C002",
+  "reviewer": "Jordan Patel (Relationship Manager)",
+  "decisions": [
+    {
+      "action": "dismiss",
+      "anomaly_id": "duplicate_transaction:C002-T0057",
+      "note": "Client confirmed two separate fuel purchases (two cars filled up)."
+    },
+    {
+      "action": "dismiss",
+      "anomaly_id": "iqr_outlier:C002-T0079",
+      "note": "Anniversary dinner; the client mentioned it in advance."
+    },
+    {
+      "action": "override_severity",
+      "anomaly_id": "zscore_outlier:C002-T0079",
+      "value": "low",
+      "note": "Same anniversary dinner; keep on record at low severity."
+    },
+    {
+      "action": "approve",
+      "note": "Apex transfer escalated to compliance separately."
+    }
+  ]
+}

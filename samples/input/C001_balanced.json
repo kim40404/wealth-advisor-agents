@@ -1,0 +1,1063 @@
+{
+  "client_id": "C001",
+  "name": "Sarah Chen",
+  "currency": "USD",
+  "monthly_income": 9500,
+  "transactions": [
+    {
+      "id": "C001-T0001",
+      "timestamp": "2026-07-01T08:30:00",
+      "amount": 2400,
+      "direction": "debit",
+      "type": "direct_debit",
+      "category": "housing",
+      "counterparty": "Parkview Apartments LLC",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0002",
+      "timestamp": "2026-07-01T09:00:00",
+      "amount": 4750,
+      "direction": "credit",
+      "type": "deposit",
+      "category": "salary",
+      "counterparty": "Northwind Analytics Payroll",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0003",
+      "timestamp": "2026-07-02T10:00:00",
+      "amount": 1000,
+      "direction": "debit",
+      "type": "transfer",
+      "category": "investment",
+      "counterparty": "Vanguard Brokerage",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0004",
+      "timestamp": "2026-07-02T14:11:00",
+      "amount": 36.61,
+      "direction": "debit",
+      "type": "card",
+      "category": "dining",
+      "counterparty": "Blue Bottle Coffee",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0005",
+      "timestamp": "2026-07-02T17:22:00",
+      "amount": 34.97,
+      "direction": "debit",
+      "type": "card",
+      "category": "transport",
+      "counterparty": "Shell",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0006",
+      "timestamp": "2026-07-03T08:35:00",
+      "amount": 39.77,
+      "direction": "debit",
+      "type": "card",
+      "category": "health",
+      "counterparty": "CVS Pharmacy",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0007",
+      "timestamp": "2026-07-03T10:56:00",
+      "amount": 89.27,
+      "direction": "debit",
+      "type": "card",
+      "category": "shopping",
+      "counterparty": "Target",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0008",
+      "timestamp": "2026-07-03T12:12:00",
+      "amount": 63.52,
+      "direction": "debit",
+      "type": "card",
+      "category": "groceries",
+      "counterparty": "Trader Joe's",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0009",
+      "timestamp": "2026-07-03T14:29:00",
+      "amount": 79.99,
+      "direction": "debit",
+      "type": "card",
+      "category": "groceries",
+      "counterparty": "Whole Foods Market",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0010",
+      "timestamp": "2026-07-05T07:15:00",
+      "amount": 154.87,
+      "direction": "debit",
+      "type": "direct_debit",
+      "category": "utilities",
+      "counterparty": "City Power & Water",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0011",
+      "timestamp": "2026-07-05T18:11:00",
+      "amount": 205.64,
+      "direction": "debit",
+      "type": "card",
+      "category": "shopping",
+      "counterparty": "REI",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0012",
+      "timestamp": "2026-07-07T16:06:00",
+      "amount": 41.15,
+      "direction": "debit",
+      "type": "card",
+      "category": "dining",
+      "counterparty": "Olive Garden",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0013",
+      "timestamp": "2026-07-07T17:14:00",
+      "amount": 150.52,
+      "direction": "debit",
+      "type": "card",
+      "category": "groceries",
+      "counterparty": "Safeway",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0014",
+      "timestamp": "2026-07-08T07:20:00",
+      "amount": 85.0,
+      "direction": "debit",
+      "type": "direct_debit",
+      "category": "utilities",
+      "counterparty": "Verizon Wireless",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0015",
+      "timestamp": "2026-07-08T18:50:00",
+      "amount": 91.45,
+      "direction": "debit",
+      "type": "card",
+      "category": "groceries",
+      "counterparty": "Trader Joe's",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0016",
+      "timestamp": "2026-07-10T21:55:00",
+      "amount": 19.79,
+      "direction": "debit",
+      "type": "card",
+      "category": "transport",
+      "counterparty": "Uber",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0017",
+      "timestamp": "2026-07-12T07:25:00",
+      "amount": 69.99,
+      "direction": "debit",
+      "type": "direct_debit",
+      "category": "utilities",
+      "counterparty": "Comcast Xfinity",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0018",
+      "timestamp": "2026-07-12T19:23:00",
+      "amount": 18.63,
+      "direction": "debit",
+      "type": "card",
+      "category": "dining",
+      "counterparty": "Chipotle",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0019",
+      "timestamp": "2026-07-13T18:46:00",
+      "amount": 73.48,
+      "direction": "debit",
+      "type": "card",
+      "category": "dining",
+      "counterparty": "Blue Bottle Coffee",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0020",
+      "timestamp": "2026-07-13T19:42:00",
+      "amount": 46.04,
+      "direction": "debit",
+      "type": "card",
+      "category": "dining",
+      "counterparty": "Chipotle",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0021",
+      "timestamp": "2026-07-13T20:24:00",
+      "amount": 33.35,
+      "direction": "debit",
+      "type": "card",
+      "category": "dining",
+      "counterparty": "Sakura Sushi",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0022",
+      "timestamp": "2026-07-15T08:12:00",
+      "amount": 30.69,
+      "direction": "debit",
+      "type": "card",
+      "category": "entertainment",
+      "counterparty": "AMC Theatres",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0023",
+      "timestamp": "2026-07-15T09:00:00",
+      "amount": 4750,
+      "direction": "credit",
+      "type": "deposit",
+      "category": "salary",
+      "counterparty": "Northwind Analytics Payroll",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0024",
+      "timestamp": "2026-07-15T21:52:00",
+      "amount": 17.11,
+      "direction": "debit",
+      "type": "card",
+      "category": "transport",
+      "counterparty": "Uber",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0025",
+      "timestamp": "2026-07-18T13:29:00",
+      "amount": 50.58,
+      "direction": "debit",
+      "type": "card",
+      "category": "groceries",
+      "counterparty": "Whole Foods Market",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0026",
+      "timestamp": "2026-07-19T15:10:00",
+      "amount": 33.43,
+      "direction": "debit",
+      "type": "card",
+      "category": "transport",
+      "counterparty": "Uber",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0027",
+      "timestamp": "2026-07-20T06:00:00",
+      "amount": 15.49,
+      "direction": "debit",
+      "type": "card",
+      "category": "entertainment",
+      "counterparty": "Netflix",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0028",
+      "timestamp": "2026-07-20T20:38:00",
+      "amount": 46.8,
+      "direction": "debit",
+      "type": "card",
+      "category": "transport",
+      "counterparty": "Uber",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0029",
+      "timestamp": "2026-07-21T21:39:00",
+      "amount": 123.22,
+      "direction": "debit",
+      "type": "card",
+      "category": "groceries",
+      "counterparty": "Whole Foods Market",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0030",
+      "timestamp": "2026-07-22T21:00:00",
+      "amount": 53.01,
+      "direction": "debit",
+      "type": "card",
+      "category": "transport",
+      "counterparty": "Uber",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0031",
+      "timestamp": "2026-07-23T20:13:00",
+      "amount": 82.84,
+      "direction": "debit",
+      "type": "card",
+      "category": "groceries",
+      "counterparty": "Trader Joe's",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0032",
+      "timestamp": "2026-07-24T16:28:00",
+      "amount": 215.27,
+      "direction": "debit",
+      "type": "card",
+      "category": "shopping",
+      "counterparty": "Target",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0033",
+      "timestamp": "2026-07-25T16:23:00",
+      "amount": 67.04,
+      "direction": "debit",
+      "type": "card",
+      "category": "groceries",
+      "counterparty": "Trader Joe's",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0034",
+      "timestamp": "2026-08-01T08:30:00",
+      "amount": 2400,
+      "direction": "debit",
+      "type": "direct_debit",
+      "category": "housing",
+      "counterparty": "Parkview Apartments LLC",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0035",
+      "timestamp": "2026-08-01T08:40:00",
+      "amount": 90.48,
+      "direction": "debit",
+      "type": "card",
+      "category": "groceries",
+      "counterparty": "Whole Foods Market",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0036",
+      "timestamp": "2026-08-01T09:00:00",
+      "amount": 4750,
+      "direction": "credit",
+      "type": "deposit",
+      "category": "salary",
+      "counterparty": "Northwind Analytics Payroll",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0037",
+      "timestamp": "2026-08-02T10:00:00",
+      "amount": 1000,
+      "direction": "debit",
+      "type": "transfer",
+      "category": "investment",
+      "counterparty": "Vanguard Brokerage",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0038",
+      "timestamp": "2026-08-02T17:21:00",
+      "amount": 43.82,
+      "direction": "debit",
+      "type": "card",
+      "category": "transport",
+      "counterparty": "Shell",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0039",
+      "timestamp": "2026-08-02T19:55:00",
+      "amount": 80.54,
+      "direction": "debit",
+      "type": "card",
+      "category": "shopping",
+      "counterparty": "Target",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0040",
+      "timestamp": "2026-08-04T13:01:00",
+      "amount": 47.97,
+      "direction": "debit",
+      "type": "card",
+      "category": "dining",
+      "counterparty": "Sakura Sushi",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0041",
+      "timestamp": "2026-08-04T16:51:00",
+      "amount": 148.62,
+      "direction": "debit",
+      "type": "card",
+      "category": "groceries",
+      "counterparty": "Trader Joe's",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0042",
+      "timestamp": "2026-08-04T19:05:00",
+      "amount": 215.57,
+      "direction": "debit",
+      "type": "card",
+      "category": "shopping",
+      "counterparty": "REI",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0043",
+      "timestamp": "2026-08-05T07:15:00",
+      "amount": 169.47,
+      "direction": "debit",
+      "type": "direct_debit",
+      "category": "utilities",
+      "counterparty": "City Power & Water",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0044",
+      "timestamp": "2026-08-05T12:22:00",
+      "amount": 123.07,
+      "direction": "debit",
+      "type": "card",
+      "category": "groceries",
+      "counterparty": "Whole Foods Market",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0045",
+      "timestamp": "2026-08-05T15:34:00",
+      "amount": 55.26,
+      "direction": "debit",
+      "type": "card",
+      "category": "dining",
+      "counterparty": "Blue Bottle Coffee",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0046",
+      "timestamp": "2026-08-07T08:49:00",
+      "amount": 50.69,
+      "direction": "debit",
+      "type": "card",
+      "category": "transport",
+      "counterparty": "Uber",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0047",
+      "timestamp": "2026-08-07T10:42:00",
+      "amount": 26.07,
+      "direction": "debit",
+      "type": "card",
+      "category": "dining",
+      "counterparty": "Chipotle",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0048",
+      "timestamp": "2026-08-07T15:19:00",
+      "amount": 44.31,
+      "direction": "debit",
+      "type": "card",
+      "category": "transport",
+      "counterparty": "Chevron",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0049",
+      "timestamp": "2026-08-08T07:20:00",
+      "amount": 85.0,
+      "direction": "debit",
+      "type": "direct_debit",
+      "category": "utilities",
+      "counterparty": "Verizon Wireless",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0050",
+      "timestamp": "2026-08-08T09:17:00",
+      "amount": 120.13,
+      "direction": "debit",
+      "type": "card",
+      "category": "groceries",
+      "counterparty": "Trader Joe's",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0051",
+      "timestamp": "2026-08-08T20:17:00",
+      "amount": 99.19,
+      "direction": "debit",
+      "type": "card",
+      "category": "groceries",
+      "counterparty": "Trader Joe's",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0052",
+      "timestamp": "2026-08-09T10:16:00",
+      "amount": 98.6,
+      "direction": "debit",
+      "type": "card",
+      "category": "groceries",
+      "counterparty": "Whole Foods Market",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0053",
+      "timestamp": "2026-08-11T16:46:00",
+      "amount": 18.27,
+      "direction": "debit",
+      "type": "card",
+      "category": "health",
+      "counterparty": "CVS Pharmacy",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0054",
+      "timestamp": "2026-08-12T07:25:00",
+      "amount": 69.99,
+      "direction": "debit",
+      "type": "direct_debit",
+      "category": "utilities",
+      "counterparty": "Comcast Xfinity",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0055",
+      "timestamp": "2026-08-13T18:03:00",
+      "amount": 67.92,
+      "direction": "debit",
+      "type": "card",
+      "category": "dining",
+      "counterparty": "Olive Garden",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0056",
+      "timestamp": "2026-08-15T09:00:00",
+      "amount": 4750,
+      "direction": "credit",
+      "type": "deposit",
+      "category": "salary",
+      "counterparty": "Northwind Analytics Payroll",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0057",
+      "timestamp": "2026-08-15T18:03:00",
+      "amount": 23.57,
+      "direction": "debit",
+      "type": "card",
+      "category": "transport",
+      "counterparty": "Chevron",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0058",
+      "timestamp": "2026-08-15T18:36:00",
+      "amount": 50.11,
+      "direction": "debit",
+      "type": "card",
+      "category": "groceries",
+      "counterparty": "Safeway",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0059",
+      "timestamp": "2026-08-16T19:51:00",
+      "amount": 192.96,
+      "direction": "debit",
+      "type": "card",
+      "category": "shopping",
+      "counterparty": "Target",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0060",
+      "timestamp": "2026-08-18T17:34:00",
+      "amount": 81.27,
+      "direction": "debit",
+      "type": "card",
+      "category": "groceries",
+      "counterparty": "Whole Foods Market",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0061",
+      "timestamp": "2026-08-20T06:00:00",
+      "amount": 15.49,
+      "direction": "debit",
+      "type": "card",
+      "category": "entertainment",
+      "counterparty": "Netflix",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0062",
+      "timestamp": "2026-08-22T12:47:00",
+      "amount": 35.12,
+      "direction": "debit",
+      "type": "card",
+      "category": "dining",
+      "counterparty": "Sakura Sushi",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0063",
+      "timestamp": "2026-08-22T12:49:00",
+      "amount": 38.51,
+      "direction": "debit",
+      "type": "card",
+      "category": "transport",
+      "counterparty": "Chevron",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0064",
+      "timestamp": "2026-08-22T18:43:00",
+      "amount": 73.16,
+      "direction": "debit",
+      "type": "card",
+      "category": "dining",
+      "counterparty": "Blue Bottle Coffee",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0065",
+      "timestamp": "2026-08-23T14:06:00",
+      "amount": 30.36,
+      "direction": "debit",
+      "type": "card",
+      "category": "entertainment",
+      "counterparty": "AMC Theatres",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0066",
+      "timestamp": "2026-08-27T08:00:00",
+      "amount": 29.71,
+      "direction": "debit",
+      "type": "card",
+      "category": "transport",
+      "counterparty": "Uber",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0067",
+      "timestamp": "2026-09-01T08:30:00",
+      "amount": 2400,
+      "direction": "debit",
+      "type": "direct_debit",
+      "category": "housing",
+      "counterparty": "Parkview Apartments LLC",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0068",
+      "timestamp": "2026-09-01T09:00:00",
+      "amount": 4750,
+      "direction": "credit",
+      "type": "deposit",
+      "category": "salary",
+      "counterparty": "Northwind Analytics Payroll",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0069",
+      "timestamp": "2026-09-02T10:00:00",
+      "amount": 1000,
+      "direction": "debit",
+      "type": "transfer",
+      "category": "investment",
+      "counterparty": "Vanguard Brokerage",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0070",
+      "timestamp": "2026-09-02T13:03:00",
+      "amount": 25.43,
+      "direction": "debit",
+      "type": "card",
+      "category": "health",
+      "counterparty": "CVS Pharmacy",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0071",
+      "timestamp": "2026-09-04T09:02:00",
+      "amount": 96.56,
+      "direction": "debit",
+      "type": "card",
+      "category": "groceries",
+      "counterparty": "Whole Foods Market",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0072",
+      "timestamp": "2026-09-04T12:43:00",
+      "amount": 53.56,
+      "direction": "debit",
+      "type": "card",
+      "category": "dining",
+      "counterparty": "Chipotle",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0073",
+      "timestamp": "2026-09-04T17:33:00",
+      "amount": 152.49,
+      "direction": "debit",
+      "type": "card",
+      "category": "groceries",
+      "counterparty": "Whole Foods Market",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0074",
+      "timestamp": "2026-09-05T07:15:00",
+      "amount": 134.31,
+      "direction": "debit",
+      "type": "direct_debit",
+      "category": "utilities",
+      "counterparty": "City Power & Water",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0075",
+      "timestamp": "2026-09-05T15:25:00",
+      "amount": 44.05,
+      "direction": "debit",
+      "type": "card",
+      "category": "entertainment",
+      "counterparty": "AMC Theatres",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0076",
+      "timestamp": "2026-09-06T15:28:00",
+      "amount": 32.94,
+      "direction": "debit",
+      "type": "card",
+      "category": "transport",
+      "counterparty": "Uber",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0077",
+      "timestamp": "2026-09-08T07:20:00",
+      "amount": 85.0,
+      "direction": "debit",
+      "type": "direct_debit",
+      "category": "utilities",
+      "counterparty": "Verizon Wireless",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0078",
+      "timestamp": "2026-09-09T08:48:00",
+      "amount": 50.37,
+      "direction": "debit",
+      "type": "card",
+      "category": "transport",
+      "counterparty": "Uber",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0079",
+      "timestamp": "2026-09-09T14:48:00",
+      "amount": 26.97,
+      "direction": "debit",
+      "type": "card",
+      "category": "dining",
+      "counterparty": "Chipotle",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0080",
+      "timestamp": "2026-09-09T17:52:00",
+      "amount": 40.48,
+      "direction": "debit",
+      "type": "card",
+      "category": "transport",
+      "counterparty": "Shell",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0081",
+      "timestamp": "2026-09-09T20:01:00",
+      "amount": 44.51,
+      "direction": "debit",
+      "type": "card",
+      "category": "transport",
+      "counterparty": "Shell",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0082",
+      "timestamp": "2026-09-10T12:15:00",
+      "amount": 29.11,
+      "direction": "debit",
+      "type": "card",
+      "category": "dining",
+      "counterparty": "Chipotle",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0083",
+      "timestamp": "2026-09-11T20:02:00",
+      "amount": 21.63,
+      "direction": "debit",
+      "type": "card",
+      "category": "transport",
+      "counterparty": "Shell",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0084",
+      "timestamp": "2026-09-12T07:25:00",
+      "amount": 69.99,
+      "direction": "debit",
+      "type": "direct_debit",
+      "category": "utilities",
+      "counterparty": "Comcast Xfinity",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0085",
+      "timestamp": "2026-09-12T15:54:00",
+      "amount": 214.4,
+      "direction": "debit",
+      "type": "card",
+      "category": "shopping",
+      "counterparty": "Target",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0086",
+      "timestamp": "2026-09-15T09:00:00",
+      "amount": 4750,
+      "direction": "credit",
+      "type": "deposit",
+      "category": "salary",
+      "counterparty": "Northwind Analytics Payroll",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0087",
+      "timestamp": "2026-09-15T10:02:00",
+      "amount": 158.35,
+      "direction": "debit",
+      "type": "card",
+      "category": "groceries",
+      "counterparty": "Whole Foods Market",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0088",
+      "timestamp": "2026-09-16T11:12:00",
+      "amount": 45.33,
+      "direction": "debit",
+      "type": "card",
+      "category": "dining",
+      "counterparty": "Blue Bottle Coffee",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0089",
+      "timestamp": "2026-09-17T10:36:00",
+      "amount": 120.87,
+      "direction": "debit",
+      "type": "card",
+      "category": "groceries",
+      "counterparty": "Trader Joe's",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0090",
+      "timestamp": "2026-09-19T20:42:00",
+      "amount": 130.02,
+      "direction": "debit",
+      "type": "card",
+      "category": "groceries",
+      "counterparty": "Safeway",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0091",
+      "timestamp": "2026-09-20T06:00:00",
+      "amount": 15.49,
+      "direction": "debit",
+      "type": "card",
+      "category": "entertainment",
+      "counterparty": "Netflix",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0092",
+      "timestamp": "2026-09-20T12:54:00",
+      "amount": 216.23,
+      "direction": "debit",
+      "type": "card",
+      "category": "shopping",
+      "counterparty": "Amazon.com",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0093",
+      "timestamp": "2026-09-21T16:24:00",
+      "amount": 28.15,
+      "direction": "debit",
+      "type": "card",
+      "category": "dining",
+      "counterparty": "Olive Garden",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0094",
+      "timestamp": "2026-09-21T20:34:00",
+      "amount": 56.05,
+      "direction": "debit",
+      "type": "card",
+      "category": "groceries",
+      "counterparty": "Whole Foods Market",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0095",
+      "timestamp": "2026-09-22T12:05:00",
+      "amount": 63.52,
+      "direction": "debit",
+      "type": "card",
+      "category": "shopping",
+      "counterparty": "Amazon.com",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0096",
+      "timestamp": "2026-09-22T17:23:00",
+      "amount": 45.32,
+      "direction": "debit",
+      "type": "card",
+      "category": "transport",
+      "counterparty": "Uber",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0097",
+      "timestamp": "2026-09-23T08:15:00",
+      "amount": 38.43,
+      "direction": "debit",
+      "type": "card",
+      "category": "dining",
+      "counterparty": "Sakura Sushi",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0098",
+      "timestamp": "2026-09-23T20:58:00",
+      "amount": 123.59,
+      "direction": "debit",
+      "type": "card",
+      "category": "groceries",
+      "counterparty": "Safeway",
+      "currency": "USD"
+    },
+    {
+      "id": "C001-T0099",
+      "timestamp": "2026-09-24T11:41:00",
+      "amount": 63.18,
+      "direction": "debit",
+      "type": "card",
+      "category": "groceries",
+      "counterparty": "Whole Foods Market",
+      "currency": "USD"
+    }
+  ],
+  "holdings": [
+    {
+      "symbol": "VTI",
+      "name": "Vanguard Total Stock Market ETF",
+      "asset_class": "equity",
+      "diversified": true,
+      "quantity": 210,
+      "market_value": 62000.0,
+      "cost_basis": 51000.0,
+      "peak_value": 63500.0
+    },
+    {
+      "symbol": "VXUS",
+      "name": "Vanguard Total International Stock ETF",
+      "asset_class": "equity",
+      "diversified": true,
+      "quantity": 470,
+      "market_value": 31000.0,
+      "cost_basis": 28500.0,
+      "peak_value": 32200.0
+    },
+    {
+      "symbol": "BND",
+      "name": "Vanguard Total Bond Market ETF",
+      "asset_class": "bond",
+      "diversified": true,
+      "quantity": 660,
+      "market_value": 48000.0,
+      "cost_basis": 50500.0,
+      "peak_value": 50900.0
+    },
+    {
+      "symbol": "VTIP",
+      "name": "Vanguard Short-Term Inflation-Protected ETF",
+      "asset_class": "bond",
+      "diversified": true,
+      "quantity": 360,
+      "market_value": 18000.0,
+      "cost_basis": 17600.0,
+      "peak_value": 18200.0
+    },
+    {
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
+      "asset_class": "equity",
+      "quantity": 62,
+      "market_value": 14500.0,
+      "cost_basis": 9800.0,
+      "peak_value": 15900.0
+    },
+    {
+      "symbol": "HYSA",
+      "name": "Ally High-Yield Savings",
+      "asset_class": "cash",
+      "market_value": 32000.0,
+      "cost_basis": 32000.0
+    },
+    {
+      "symbol": "CHK",
+      "name": "Chase Checking",
+      "asset_class": "cash",
+      "market_value": 8500.0,
+      "cost_basis": 8500.0
+    }
+  ]
+}

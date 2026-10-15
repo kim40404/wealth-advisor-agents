@@ -1,0 +1,263 @@
+{
+  "run_id": "20261015T213016-876344",
+  "generated_at": "2026-10-15T14:30:16.244359Z",
+  "client_id": "C001",
+  "client": {
+    "client_id": "C001",
+    "name": "Sarah Chen",
+    "currency": "USD",
+    "declared_monthly_income": 9500.0,
+    "risk_tolerance": "moderate",
+    "risk_tolerance_source": "crm",
+    "kyc_status": "verified",
+    "goals": [
+      "Buy a family home within 5 years",
+      "Retire at 60"
+    ],
+    "investment_horizon_years": 25,
+    "relationship_manager": "Alicia Gomez",
+    "last_contact_date": "2026-08-14"
+  },
+  "status": "success",
+  "confidence": 1.0,
+  "confidence_notes": [],
+  "summary": "Sarah Chen (moderate risk profile) has a risk score of 0/100 with 0 active anomalies. No unusual transactions, spending trends or portfolio risks were detected. First review on record for this client, so there is no earlier run to compare against. First priority: Keep the current allocation and rebalance at the next scheduled review.",
+  "data_quality": {
+    "transactions_received": 99,
+    "transactions_valid": 99,
+    "holdings_received": 7,
+    "holdings_valid": 7,
+    "crm_status": "ok",
+    "market_status": "ok",
+    "issues": []
+  },
+  "metrics": {
+    "currency": "USD",
+    "total_portfolio_value": 214000.0,
+    "allocation_pct": {
+      "equity": 50.2,
+      "bond": 30.8,
+      "cash": 18.9
+    },
+    "top_holding": {
+      "symbol": "VTI",
+      "name": "Vanguard Total Stock Market ETF",
+      "pct": 29.0,
+      "diversified": true
+    },
+    "hhi": 1908,
+    "risky_asset_pct": 50.2,
+    "cash_holdings": 40500.0,
+    "portfolio_return_pct": 8.1,
+    "benchmark": {
+      "name": "Moderate model (60/35/5)",
+      "return_1y_pct": 8.4,
+      "excess_return_pct": -0.3,
+      "risk_free_rate_pct": 4.25,
+      "as_of": "2026-09-30"
+    },
+    "monthly_cash_flow": [
+      {
+        "month": "2026-07",
+        "income": 9500.0,
+        "spending": 4469.52,
+        "invested": 1000.0,
+        "other_outflows": 0.0,
+        "net": 4030.48,
+        "spending_by_category": {
+          "housing": 2400.0,
+          "groceries": 709.16,
+          "shopping": 510.18,
+          "utilities": 309.86,
+          "dining": 249.26,
+          "transport": 205.11,
+          "entertainment": 46.18,
+          "health": 39.77
+        }
+      },
+      {
+        "month": "2026-08",
+        "income": 9500.0,
+        "spending": 4625.23,
+        "invested": 1000.0,
+        "other_outflows": 0.0,
+        "net": 3874.77,
+        "spending_by_category": {
+          "housing": 2400.0,
+          "groceries": 811.47,
+          "shopping": 489.07,
+          "utilities": 324.46,
+          "dining": 305.5,
+          "transport": 230.61,
+          "entertainment": 45.85,
+          "health": 18.27
+        }
+      },
+      {
+        "month": "2026-09",
+        "income": 9500.0,
+        "spending": 4626.33,
+        "invested": 1000.0,
+        "other_outflows": 0.0,
+        "net": 3873.67,
+        "spending_by_category": {
+          "housing": 2400.0,
+          "groceries": 901.11,
+          "shopping": 494.15,
+          "utilities": 289.3,
+          "transport": 235.25,
+          "dining": 221.55,
+          "entertainment": 59.54,
+          "health": 25.43
+        }
+      }
+    ],
+    "avg_monthly_income": 9500.0,
+    "income_source": "declared",
+    "avg_monthly_spending": 4573.69,
+    "savings_rate_pct": 51.9,
+    "spending_by_category": {
+      "housing": 7200.0,
+      "groceries": 2421.74,
+      "shopping": 1493.4,
+      "utilities": 923.62,
+      "dining": 776.31,
+      "transport": 670.97,
+      "entertainment": 151.57,
+      "health": 83.47
+    },
+    "cash_buffer_months": 8.9
+  },
+  "risk_score": 0,
+  "risk_breakdown": [
+    {
+      "component": "transaction_behaviour",
+      "points": 0,
+      "max_points": 35,
+      "reason": "no active anomalies"
+    },
+    {
+      "component": "portfolio_risk",
+      "points": 0,
+      "max_points": 30,
+      "reason": "no active anomalies"
+    },
+    {
+      "component": "liquidity_and_cashflow",
+      "points": 0,
+      "max_points": 25,
+      "reason": "no active anomalies"
+    },
+    {
+      "component": "data_and_compliance_gaps",
+      "points": 0,
+      "max_points": 10,
+      "reason": "risk tolerance known and KYC verified"
+    }
+  ],
+  "anomalies": [],
+  "recommendations": [
+    {
+      "id": "R1",
+      "action": "Keep the current allocation and rebalance at the next scheduled review.",
+      "rationale": "No concentration, drawdown or allocation issues: the largest position (VTI) is 29.0% and equities plus crypto are 50.2% of the portfolio.",
+      "priority": "low",
+      "linked_anomalies": [],
+      "confidence": 0.8
+    },
+    {
+      "id": "R2",
+      "action": "Confirm progress toward the client's goal: Buy a family home within 5 years.",
+      "rationale": "Goal recorded in the CRM; progress should be reviewed at every meeting.",
+      "priority": "low",
+      "linked_anomalies": [],
+      "confidence": 0.75
+    },
+    {
+      "id": "R3",
+      "action": "Maintain the 51.9% savings rate and direct surplus cash flow to long-term investments.",
+      "rationale": "Average monthly income USD 9,500.00 vs spending USD 4,573.69.",
+      "priority": "low",
+      "linked_anomalies": [],
+      "confidence": 0.75
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "outcome": "not_required",
+    "trigger_reasons": [],
+    "mode": null,
+    "reviewer": null,
+    "decided_at": null,
+    "decisions": [],
+    "changes": []
+  },
+  "memory_context": {
+    "previous_runs": 0,
+    "last_run_at": null,
+    "last_risk_score": null,
+    "risk_score_change": null,
+    "new_anomalies": [],
+    "recurring_anomalies": [],
+    "resolved_since_last_run": [],
+    "previously_dismissed": [],
+    "changes_summary": [
+      "First review on record for this client, so there is no earlier run to compare against."
+    ]
+  },
+  "execution_trace": [
+    {
+      "step": "fetch_data",
+      "agent": "data_fetcher",
+      "status": "success",
+      "duration_ms": 5.5,
+      "attempts": 1,
+      "note": null
+    },
+    {
+      "step": "analyze",
+      "agent": "analyzer",
+      "status": "success",
+      "duration_ms": 6.2,
+      "attempts": 1,
+      "note": null
+    },
+    {
+      "step": "human_checkpoint",
+      "agent": "hitl",
+      "status": "success",
+      "duration_ms": 0.1,
+      "attempts": 1,
+      "note": null
+    },
+    {
+      "step": "advise",
+      "agent": "advisor",
+      "status": "success",
+      "duration_ms": 1.2,
+      "attempts": 1,
+      "note": null
+    },
+    {
+      "step": "persist_memory",
+      "agent": "long_term_memory",
+      "status": "success",
+      "duration_ms": 1.8,
+      "attempts": 1,
+      "note": null
+    }
+  ],
+  "routing_decisions": [
+    "plan: execution plan: fetch_data -> analyze -> human_checkpoint -> advise -> persist_memory",
+    "proceed: fetch_data succeeded -> routing to analyze",
+    "proceed: analyze succeeded -> routing to human_checkpoint",
+    "skip_review: no high/critical anomalies and risk score 0 < 60 -> no human review needed",
+    "proceed: human_checkpoint succeeded -> routing to advise",
+    "proceed: advise succeeded -> routing to persist_memory",
+    "proceed: persist_memory succeeded -> finalizing the report"
+  ],
+  "llm_used": "rule_based",
+  "errors": [],
+  "warnings": [],
+  "log_file": "logs/run_20261015T213016-876344.jsonl"
+}
