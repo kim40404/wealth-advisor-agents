@@ -1,0 +1,15 @@
+{
+  "as_of": "2026-09-30",
+  "risk_free_rate_pct": 4.25,
+  "indices": {
+    "SP500": {"name": "S&P 500", "return_1y_pct": 11.8},
+    "MSCI_ACWI": {"name": "MSCI All Country World", "return_1y_pct": 9.7},
+    "US_AGG": {"name": "Bloomberg US Aggregate Bond", "return_1y_pct": 4.1},
+    "BTC": {"name": "Bitcoin", "return_1y_pct": 35.0}
+  },
+  "model_portfolios": {
+    "conservative": {"name": "Conservative model (35/55/10)", "allocation_pct": {"equity": 35, "bond": 55, "cash": 10}, "return_1y_pct": 6.2},
+    "moderate": {"name": "Moderate model (60/35/5)", "allocation_pct": {"equity": 60, "bond": 35, "cash": 5}, "return_1y_pct": 8.4},
+    "aggressive": {"name": "Aggressive model (85/10/5)", "allocation_pct": {"equity": 85, "bond": 10, "cash": 5}, "return_1y_pct": 10.5}
+  }
+}

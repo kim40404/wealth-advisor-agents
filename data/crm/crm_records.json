@@ -1,0 +1,18 @@
+{
+  "C001": {
+    "risk_tolerance": "moderate",
+    "goals": ["Buy a family home within 5 years", "Retire at 60"],
+    "investment_horizon_years": 25,
+    "kyc_status": "verified",
+    "relationship_manager": "Alicia Gomez",
+    "last_contact_date": "2026-08-14"
+  },
+  "C002": {
+    "risk_tolerance": "conservative",
+    "goals": ["Retirement income from 2030", "Preserve capital"],
+    "investment_horizon_years": 4,
+    "kyc_status": "verified",
+    "relationship_manager": "Jordan Patel",
+    "last_contact_date": "2026-03-02"
+  }
+}
