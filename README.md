@@ -522,10 +522,13 @@ Outputs (`samples/output/`, all real, generated in this order from an empty memo
 | `--client C002 --auto-approve --output-dir samples/output/rerun_after_review` | [`rerun_after_review/C002_report.md`](samples/output/rerun_after_review/C002_report.md) | "previously dismissed by advisor", severity override remembered |
 | `--client C001 --auto-approve --simulate-failures crm_failure_rate=0.7 --output-dir samples/output/crm_failure` | [`crm_failure/C001_report.md`](samples/output/crm_failure/C001_report.md) | **partial**, CRM failed 3 times, confidence 0.80 |
 | `--client C999 --auto-approve --output-dir samples/output/errors` | [`errors/C999_report.md`](samples/output/errors/C999_report.md) | **failed** cleanly, exit code 1 |
+| `--client C002 --auto-approve --output-dir samples/output/with_llm` (with `GROQ_API_KEY` set) | [`with_llm/C002_report.md`](samples/output/with_llm/C002_report.md) / [`.json`](samples/output/with_llm/C002_report.json) | narrative by **Groq** (`openai/gpt-oss-120b`), fourth C002 run so it also cites memory |
 
 Also: [`example_run_C002_with_decisions.jsonl`](samples/output/example_run_C002_with_decisions.jsonl) (one full JSONL log) and [`memory_C002.json`](samples/output/memory_C002.json) (long-term memory after the three C002 runs).
 
-**LLM usage:** no `GROQ_API_KEY` was set when the samples were generated, so every committed sample uses the rule-based narrative (`"llm_used": "rule_based"`). This also demonstrates the fallback path. With a key, the same command uses Groq and records `"llm_used": "groq:llama-3.3-70b-versatile"`.
+**LLM usage:** only [`with_llm/`](samples/output/with_llm/C002_report.md) used the LLM (`"llm_used": "groq:openai/gpt-oss-120b"`). Every other sample was generated without a `GROQ_API_KEY` and uses the rule-based narrative (`"llm_used": "rule_based"`), which also demonstrates the fallback path. Compare its summary with [`rerun_after_review/`](samples/output/rerun_after_review/C002_report.md): the wording differs, but the risk score, anomalies and recommendation priorities come from the same deterministic analysis, and every number passed the grounding check.
+
+**Model choice:** the brief suggested `llama-3.3-70b-versatile`, but Groq no longer serves that model (the API returns `model_not_found`; the system fell back to rule-based, as designed). The default is now `openai/gpt-oss-120b`, the largest general-purpose model Groq currently serves. Any other Groq model can be used by setting `GROQ_MODEL` in `.env`.
 
 Console output (trimmed, `python main.py --client C002 --auto-approve`):
 

@@ -52,7 +52,7 @@ class Settings:
     log_level: str = "INFO"
 
     groq_api_key: str | None = None
-    groq_model: str = "llama-3.3-70b-versatile"
+    groq_model: str = "openai/gpt-oss-120b"
 
     # Tool registry behaviour
     tool_max_attempts: int = 3
@@ -77,6 +77,6 @@ class Settings:
         env = {
             "log_level": os.getenv("LOG_LEVEL", "INFO").upper(),
             "groq_api_key": os.getenv("GROQ_API_KEY") or None,
-            "groq_model": os.getenv("GROQ_MODEL") or "llama-3.3-70b-versatile",
+            "groq_model": os.getenv("GROQ_MODEL") or "openai/gpt-oss-120b",
         }
         return cls(**{**env, **overrides})
